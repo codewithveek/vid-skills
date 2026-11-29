@@ -288,6 +288,21 @@
         }
       },
       {
+        "id": "sh6b",
+        "lineId": "l4",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "repeat",
+            "label": "THE SAME CHEMICAL",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        },
+        "anchor": "same"
+      },
+      {
         "id": "sh7",
         "lineId": "l5",
         "scene": {

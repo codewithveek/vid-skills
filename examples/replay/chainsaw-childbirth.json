@@ -269,6 +269,21 @@
         }
       },
       {
+        "id": "sh3b",
+        "lineId": "l2",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "bone",
+            "label": "CUT THROUGH CARTILAGE",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "cartilage"
+      },
+      {
         "id": "sh4",
         "lineId": "l3",
         "scene": {
@@ -291,6 +306,21 @@
           "highlight": "1785",
           "cps": 10
         }
+      },
+      {
+        "id": "sh5b",
+        "lineId": "l4",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "stethoscope",
+            "label": "TWO SCOTTISH DOCTORS",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        },
+        "anchor": "John"
       },
       {
         "id": "sh6",
