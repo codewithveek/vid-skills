@@ -8,9 +8,9 @@ SOURCES:
 PLATFORMS: {{platforms}}
 
 Return:
-- title: ≤ 70 characters, curiosity-driven but accurate, no clickbait lies, no ALL CAPS.
+- title: ≤ 60 characters: the claim in plain words (e.g. "Pencils are yellow because of one brand"). No hashtags in the title, no trailing "..." teasers, no clickbait lies, no ALL CAPS. Short-form feeds and search both read the title; a hashtag-only or cut-off title wastes it.
 - description: 2–4 short paragraphs. First line restates the hook. Then the key insight in one sentence. Then "Sources:" followed by the source URLs (one per line). Under 1,500 characters.
-- hashtags: 3–8 relevant tags without the # sign, lowercase, no spaces.
+- hashtags: 2–3 tags without the # sign, lowercase, no spaces, each one about this video's subject. Never add unrelated trending tags: they mislabel the video for the feed and read as spam.
 - keywords: 5–12 search keywords.
 - hook: one line (≤ 120 chars) for caption-first platforms (TikTok, Instagram, X).
 - altText: one sentence describing the video for accessibility.

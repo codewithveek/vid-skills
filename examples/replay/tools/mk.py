@@ -36,6 +36,12 @@ def sh(i, line, scene, anchor=None):
 HANDLE = "@hiddeninplainsight.tv"
 CTA = lambda n: [sh(f"sh{n}", "lz", {"type": "cta", "variant": "subscribe-morph", "text": "FOLLOW", "doneText": "FOLLOWING"}), sh(f"sh{n+1}", "lz", {"type": "endcard", "handle": HANDLE})]
 CTAB = B("b9", "cta", [L("lz", "Follow for more things hiding in plain sight.", ["Follow"], (), 0.2)])
+def ASK(question, emph, left, right):
+    """Close on a pick-a-side question (spoken) over a two-sided card, then the handle. Replaces CTAB/CTA:
+    a question earns comments and loops the Short; the follow line spent ~3 s at the lowest-retention point."""
+    beat = B("b9", "cta", [L("lz", question, emph, (), 0.6)])
+    shots = lambda n: [sh(f"sh{n}", "lz", versus(left, right, "none")), sh(f"sh{n+1}", "lz", {"type": "endcard", "handle": HANDLE}, emph[-1])]
+    return beat, shots
 REV = {"pass": True, "score": 90, "issues": []}
 def doss(topic, summary, angle, claims): return {"topic": topic, "summary": summary, "angle": angle, "claims": claims, "timeline": [], "analogies": [], "visualIdeas": [], "openQuestions": []}
 def copy(title, desc, tags, kw, hook, alt, pin, src):
