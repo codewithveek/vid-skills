@@ -74,7 +74,7 @@ out("superglue-too-sticky.json", {
   sh("sh4", "l2", pxb(36529666, "a gloved hand holding a test tube in a lab"), "chemist"),
   sh("sh5", "l3", tw("cyanoacrylate:", "stuck to everything", 14)),
   sh("sh6", "l4", pxb(16620330, "a fighter jet canopy", "Jet canopy research, 1951")),
-  sh("sh6b", "l4", icon("repeat", "THE SAME CHEMICAL", "#FFD400"), "same"),
+  sh("sh6b", "l4", icon("repeat", "THE SAME CHEMICAL", "#FFD400"), "ran"),
   sh("sh7", "l5", versus({"icon": "flame", "title": "NO HEAT", "label": ""}, {"icon": "hand", "title": "NO PRESSURE", "label": ""}, "none")),
   sh("sh8", "l6", tw("on sale:", "1958", 10)),
   sh("sh8b", "l6", tw("Eastman 910 →", "Super Glue", 12), "Today,"),
