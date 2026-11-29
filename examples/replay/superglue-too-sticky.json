@@ -1,0 +1,406 @@
+{
+  "ResearchDossier": {
+    "topic": "Super Glue was rejected for being too sticky",
+    "summary": "In 1942 Harry Coover's team at Eastman Kodak was searching for a clear plastic for military use (gun sights per Lemelson-MIT; cockpit covers per Wikipedia). Cyanoacrylates were too sticky and were rejected. In 1951, overseeing research on heat-resistant polymers for jet canopies, Coover met cyanoacrylate again and recognised it as an adhesive needing no heat or pressure to bond. Kodak marketed it in 1958 as Eastman 910, then Super Glue. In the Vietnam War field surgeons sprayed it over wounds to stop bleeding.",
+    "angle": "A failure that became the strongest thing in your drawer.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In 1942 Harry Coover's team was looking for a clear plastic for military equipment; cyanoacrylates were too sticky and were rejected.",
+        "sources": [
+          {
+            "url": "https://lemelson.mit.edu/resources/harry-coover",
+            "title": "Harry Coover - Lemelson-MIT",
+            "quote": "They rejected cyanoacrylates"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Harry_Coover",
+            "title": "Harry Coover - Wikipedia",
+            "quote": "more secure cockpit covers for military planes"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "In 1951 Coover was overseeing Kodak chemists investigating heat-resistant polymers for jet canopies.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Harry_Coover",
+            "title": "Harry Coover - Wikipedia",
+            "quote": "investigating heat-resistant polymers for jet canopies"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "Cyanoacrylates required no heat or pressure to bond.",
+        "sources": [
+          {
+            "url": "https://lemelson.mit.edu/resources/harry-coover",
+            "title": "Harry Coover - Lemelson-MIT",
+            "quote": "they required no heat or pressure to bond"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "In 1958 the adhesive went on sale as Eastman 910, then as Super Glue.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Harry_Coover",
+            "title": "Harry Coover - Wikipedia",
+            "quote": "marketed by Kodak as Eastman 910 and then as Super Glue"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c5",
+        "text": "In the Vietnam War, field surgeons sprayed it over open wounds, which stopped bleeding.",
+        "sources": [
+          {
+            "url": "https://lemelson.mit.edu/resources/harry-coover",
+            "title": "Harry Coover - Lemelson-MIT",
+            "quote": "by spraying it over open wounds, which stopped bleeding instantly"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Super Glue Was Too Sticky",
+    "cta": "Have you ever glued your fingers together?",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "Super Glue was thrown out for being too sticky.",
+            "emphasis": [
+              "sticky."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In 1942, chemist Harry Coover was looking for a clear plastic for the military.",
+            "emphasis": [
+              "clear"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "One chemical, cyanoacrylate, glued itself to everything. So it was rejected.",
+            "emphasis": [
+              "rejected."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "In 1951, Coover was working on heat-resistant jet canopies, and ran into the same chemical again.",
+            "emphasis": [
+              "again."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l5",
+            "text": "This time he saw what it was. A glue that needed no heat, and no pressure.",
+            "emphasis": [
+              "no"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b3",
+        "kind": "proof",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l6",
+            "text": "In 1958 it finally went on sale. Today, we call it Super Glue.",
+            "emphasis": [
+              "Super"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l7",
+            "text": "And in the Vietnam War, medics sprayed it on wounds to stop the bleeding.",
+            "emphasis": [
+              "bleeding."
+            ],
+            "claimIds": [
+              "c5"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Have you ever glued your own fingers together? Be honest.",
+            "emphasis": [
+              "honest."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:5871313",
+            "prompt": "fingers covered in sticky goo",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.45
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "trash-2",
+            "label": "REJECTED: TOO STICKY",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "thrown"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Harry Coover,",
+          "highlight": "1942",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l2",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:36529666",
+            "prompt": "a gloved hand holding a test tube in a lab",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        },
+        "anchor": "chemist"
+      },
+      {
+        "id": "sh5",
+        "lineId": "l3",
+        "scene": {
+          "type": "typewriter",
+          "lead": "cyanoacrylate:",
+          "highlight": "stuck to everything",
+          "cps": 14
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l4",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:16620330",
+            "prompt": "a fighter jet canopy",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Jet canopy research, 1951"
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l5",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "flame",
+            "title": "NO HEAT",
+            "label": ""
+          },
+          "right": {
+            "icon": "hand",
+            "title": "NO PRESSURE",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "l6",
+        "scene": {
+          "type": "typewriter",
+          "lead": "on sale:",
+          "highlight": "1958",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh8b",
+        "lineId": "l6",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Eastman 910 →",
+          "highlight": "Super Glue",
+          "cps": 12
+        },
+        "anchor": "Today,"
+      },
+      {
+        "id": "sh9",
+        "lineId": "l7",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "bandage",
+            "label": "SPRAYED ON WOUNDS",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "check",
+            "title": "YES",
+            "label": "Guilty"
+          },
+          "right": {
+            "icon": "x",
+            "title": "NO",
+            "label": "Never"
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh11",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight.tv"
+        },
+        "anchor": "honest."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "Super Glue Was Rejected for Being Too Sticky",
+    "description": "Super Glue was thrown out for being too sticky.\nIn 1942, Harry Coover's team was looking for a clear plastic for the military, and cyanoacrylate glued itself to everything, so it was rejected. In 1951 he met it again while working on jet canopies, and saw a glue that needed no heat and no pressure. It went on sale in 1958.\nSources: Wikipedia (Harry Coover), Lemelson-MIT",
+    "hashtags": [
+      "superglue",
+      "inventions",
+      "chemistry"
+    ],
+    "keywords": [
+      "super glue invention",
+      "super glue invented by accident",
+      "Harry Coover",
+      "cyanoacrylate history",
+      "Eastman 910"
+    ],
+    "hook": "Super Glue was thrown out for being too sticky.",
+    "altText": "Motion-graphics explainer on how Super Glue was rejected before it was a product.",
+    "pinnedComment": "Have you ever glued your own fingers together? 🙋 Be honest.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Harry_Coover",
+        "title": "Harry Coover"
+      },
+      {
+        "url": "https://lemelson.mit.edu/resources/harry-coover",
+        "title": "Harry Coover (Lemelson-MIT)"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

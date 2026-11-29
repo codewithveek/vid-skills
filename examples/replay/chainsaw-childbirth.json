@@ -1,0 +1,430 @@
+{
+  "ResearchDossier": {
+    "topic": "The chainsaw was invented for childbirth",
+    "summary": "In 1777 Sigault performed a symphysiotomy, cutting the woman's pubic cartilage with a small knife without anaesthesia, to widen the pelvis in obstructed childbirth. In the late 18th century (c. 1783-1785) Scottish doctors John Aitken and James Jeffray pioneered chain saws for surgery (symphysiotomy and excision of diseased bone): a fine serrated link chain held between two wooden handles, to make the procedure faster and easier with less damage. Bernhard Heine's hand-cranked osteotome for cutting bone followed around 1830. The first electric chainsaw was made by Stihl in 1926 for log bucking.",
+    "angle": "A medical tool that ended up in the forest.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The chainsaw was invented to solve a dangerous problem in childbirth.",
+        "sources": [
+          {
+            "url": "https://www.history.com/articles/chainsaw-invention-origins-delivery-labor",
+            "title": "Why Was the Chainsaw Invented? - HISTORY",
+            "quote": "This tool was invented to solve a dangerous problem in childbirth."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "In a symphysiotomy, doctors cut the woman's pubic cartilage with a small knife, without anesthesia.",
+        "sources": [
+          {
+            "url": "https://www.history.com/articles/chainsaw-invention-origins-delivery-labor",
+            "title": "Why Was the Chainsaw Invented? - HISTORY",
+            "quote": "performed with a small knife without anesthesia"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "Chain saws for surgery were pioneered c. 1783-1785 by Scottish doctors John Aitken and James Jeffray.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Chainsaw",
+            "title": "Chainsaw - Wikipedia",
+            "quote": "by two Scottish doctors, John Aitken and James Jeffray"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "Aitken's saw was a fine serrated link chain held between two wooden handles.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Chainsaw",
+            "title": "Chainsaw - Wikipedia",
+            "quote": "a fine serrated link chain held between two wooden handles"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c5",
+        "text": "The tool made the procedure faster and easier, and reduced the damage to surrounding tissue.",
+        "sources": [
+          {
+            "url": "https://www.history.com/articles/chainsaw-invention-origins-delivery-labor",
+            "title": "Why Was the Chainsaw Invented? - HISTORY",
+            "quote": "to make the procedure faster and easier"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c6",
+        "text": "Bernhard Heine developed a hand-cranked chain osteotome for cutting bone around 1830.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Chainsaw",
+            "title": "Chainsaw - Wikipedia",
+            "quote": "developed around 1830"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "c7",
+        "text": "The first electric chainsaw was invented by Stihl in 1926, for log bucking.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Chainsaw",
+            "title": "Chainsaw - Wikipedia",
+            "quote": "The first electric chainsaw was invented by Stihl in 1926."
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "The Chainsaw Was Made for Childbirth",
+    "cta": "Would you have trusted that doctor?",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "The chainsaw wasn't invented for trees. It was invented for childbirth.",
+            "emphasis": [
+              "childbirth."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In the 1700s, when a baby got stuck, doctors sometimes cut through the cartilage at the front of the pelvis to make room.",
+            "emphasis": [
+              "room."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "With a small knife. And no anaesthesia.",
+            "emphasis": [
+              "no"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "Around 1785, two Scottish doctors, John Aitken and James Jeffray, came up with a faster tool.",
+            "emphasis": [
+              "faster"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l5",
+            "text": "A fine serrated chain, held between two wooden handles.",
+            "emphasis": [
+              "chain,"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l6",
+            "text": "It cut faster, and did less damage.",
+            "emphasis": [
+              "less"
+            ],
+            "claimIds": [
+              "c5"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b3",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l7",
+            "text": "Decades later, Bernhard Heine built a hand-cranked version for cutting bone.",
+            "emphasis": [
+              "hand-cranked"
+            ],
+            "claimIds": [
+              "c6"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l8",
+            "text": "The motor only came in 1926, when Stihl made an electric chainsaw for cutting logs.",
+            "emphasis": [
+              "logs."
+            ],
+            "claimIds": [
+              "c7"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Would you have trusted that doctor? Yes or no.",
+            "emphasis": [
+              "no."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:4206115",
+            "prompt": "a lumberjack cutting logs with a chainsaw",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.45
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "baby",
+            "label": "INVENTED FOR CHILDBIRTH",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "invented"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "the 1700s:",
+          "highlight": "a stuck baby",
+          "cps": 12
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "ban",
+            "label": "NO ANAESTHESIA",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Scotland, around",
+          "highlight": "1785",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:4206114",
+            "prompt": "close-up of a chainsaw chain",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "A fine serrated chain"
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "timer",
+            "label": "FASTER. LESS DAMAGE.",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "l7",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "intitle:\"Bernhard Heine's Osteotome 9\"",
+            "prompt": "Bernhard Heine's chain osteotome",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Heine's osteotome"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "l8",
+        "scene": {
+          "type": "typewriter",
+          "lead": "electric chainsaw:",
+          "highlight": "1926",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh9b",
+        "lineId": "l8",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:4206122",
+            "prompt": "a chainsaw cutting logs in a forest",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        },
+        "anchor": "chainsaw"
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "check",
+            "title": "YES",
+            "label": "Trust him"
+          },
+          "right": {
+            "icon": "x",
+            "title": "NO",
+            "label": "Run"
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh11",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight.tv"
+        },
+        "anchor": "no."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "The Chainsaw Was Invented for Childbirth",
+    "description": "The chainsaw wasn't invented for trees. It was invented for childbirth.\nWhen a baby got stuck, 18th-century doctors sometimes cut the cartilage at the front of the pelvis with a small knife, with no anaesthesia. Around 1785, Scottish doctors John Aitken and James Jeffray came up with a fine serrated chain between two wooden handles: faster, and less damage. The motor came in 1926.\nSources: Wikipedia (Chainsaw), History.com",
+    "hashtags": [
+      "chainsaw",
+      "medicalhistory",
+      "inventions"
+    ],
+    "keywords": [
+      "chainsaw invented for childbirth",
+      "why was the chainsaw invented",
+      "chainsaw history",
+      "symphysiotomy",
+      "John Aitken chainsaw"
+    ],
+    "hook": "The chainsaw wasn't invented for trees. It was invented for childbirth.",
+    "altText": "Motion-graphics explainer on the medical origin of the chainsaw.",
+    "pinnedComment": "Would you have trusted that doctor? 😬 Yes or no.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chainsaw",
+        "title": "Chainsaw"
+      },
+      {
+        "url": "https://www.history.com/articles/chainsaw-invention-origins-delivery-labor",
+        "title": "Why Was the Chainsaw Invented? (History.com)"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}
