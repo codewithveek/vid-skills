@@ -15,7 +15,7 @@ for spec in "$@"; do
     VIDSK_TTS=elevenlabs:${VOICE:-nPczCjzI2devNBz1zQrb} VIDSK_LLM=static:examples/replay/$r.json)
   if [ "$MODE" = make ]; then
     topic=$(python3 -c "import json;print(json.load(open('examples/replay/$r.json'))['ResearchDossier']['topic'])")
-    env -i "${ENV[@]}" node packages/cli/bin/vidsk.mjs make "$topic" --handle @hiddeninplainsight.tv --out $OUT/$d --job $j > $OUT/$d/make.log 2>&1
+    env -i "${ENV[@]}" node packages/cli/bin/vidsk.mjs make "$topic" --handle @hiddeninplainsight1_tv --out $OUT/$d --job $j > $OUT/$d/make.log 2>&1
   else
     env -i "${ENV[@]}" node packages/cli/bin/vidsk.mjs resume $j --out $OUT/$d --force $f > $OUT/$d/resume.log 2>&1
   fi

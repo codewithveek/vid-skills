@@ -33,7 +33,7 @@ def sh(i, line, scene, anchor=None):
     d = {"id": i, "lineId": line, "scene": scene}
     if anchor: d["anchor"] = anchor
     return d
-HANDLE = "@hiddeninplainsight.tv"
+HANDLE = "@hiddeninplainsight1_tv"
 CTA = lambda n: [sh(f"sh{n}", "lz", {"type": "cta", "variant": "subscribe-morph", "text": "FOLLOW", "doneText": "FOLLOWING"}), sh(f"sh{n+1}", "lz", {"type": "endcard", "handle": HANDLE})]
 CTAB = B("b9", "cta", [L("lz", "Follow for more things hiding in plain sight.", ["Follow"], (), 0.2)])
 def ASK(question, emph, left, right):
