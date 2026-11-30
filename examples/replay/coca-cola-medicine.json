@@ -209,21 +209,6 @@
         }
       },
       {
-        "id": "sh2",
-        "lineId": "l1",
-        "scene": {
-          "type": "diagram",
-          "template": "icon-draw",
-          "data": {
-            "icon": "pill",
-            "label": "SOLD AS MEDICINE",
-            "color": "#FF3B30",
-            "glow": "yes"
-          }
-        },
-        "anchor": "medicine."
-      },
-      {
         "id": "sh3",
         "lineId": "l2",
         "scene": {
@@ -328,7 +313,7 @@
         }
       },
       {
-        "id": "sh10",
+        "id": "sh9",
         "lineId": "lz",
         "scene": {
           "type": "versus",
@@ -346,7 +331,7 @@
         }
       },
       {
-        "id": "sh11",
+        "id": "sh10",
         "lineId": "lz",
         "scene": {
           "type": "endcard",

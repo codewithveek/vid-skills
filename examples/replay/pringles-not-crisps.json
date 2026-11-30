@@ -210,6 +210,16 @@
         }
       },
       {
+        "id": "sh4a",
+        "lineId": "l4",
+        "scene": {
+          "type": "typewriter",
+          "lead": "High Court,",
+          "highlight": "2008",
+          "cps": 10
+        }
+      },
+      {
         "id": "sh4",
         "lineId": "l4",
         "scene": {
@@ -223,7 +233,8 @@
           "treatment": "natural",
           "move": "pushIn",
           "label": "Not found in nature?"
-        }
+        },
+        "anchor": "Their"
       },
       {
         "id": "sh5",
@@ -266,7 +277,7 @@
         "anchor": "Part"
       },
       {
-        "id": "sh8",
+        "id": "sh9",
         "lineId": "lz",
         "scene": {
           "type": "versus",
@@ -284,7 +295,7 @@
         }
       },
       {
-        "id": "sh9",
+        "id": "sh10",
         "lineId": "lz",
         "scene": {
           "type": "endcard",

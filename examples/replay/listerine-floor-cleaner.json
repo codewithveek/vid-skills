@@ -186,21 +186,6 @@
         }
       },
       {
-        "id": "sh2",
-        "lineId": "l1",
-        "scene": {
-          "type": "diagram",
-          "template": "icon-draw",
-          "data": {
-            "icon": "spray-can",
-            "label": "A FLOOR CLEANER",
-            "color": "#FFD400",
-            "glow": "yes"
-          }
-        },
-        "anchor": "floor"
-      },
-      {
         "id": "sh3",
         "lineId": "l2",
         "scene": {
@@ -282,7 +267,7 @@
         }
       },
       {
-        "id": "sh9",
+        "id": "sh8",
         "lineId": "lz",
         "scene": {
           "type": "versus",
@@ -300,7 +285,7 @@
         }
       },
       {
-        "id": "sh10",
+        "id": "sh9",
         "lineId": "lz",
         "scene": {
           "type": "endcard",

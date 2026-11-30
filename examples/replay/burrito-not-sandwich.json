@@ -186,21 +186,6 @@
         }
       },
       {
-        "id": "sh2",
-        "lineId": "l1",
-        "scene": {
-          "type": "diagram",
-          "template": "icon-draw",
-          "data": {
-            "icon": "gavel",
-            "label": "NOT A SANDWICH",
-            "color": "#FF3B30",
-            "glow": "yes"
-          }
-        },
-        "anchor": "not"
-      },
-      {
         "id": "sh3",
         "lineId": "l2",
         "scene": {
@@ -285,7 +270,7 @@
         }
       },
       {
-        "id": "sh9",
+        "id": "sh8",
         "lineId": "lz",
         "scene": {
           "type": "versus",
@@ -303,7 +288,7 @@
         }
       },
       {
-        "id": "sh10",
+        "id": "sh9",
         "lineId": "lz",
         "scene": {
           "type": "endcard",
