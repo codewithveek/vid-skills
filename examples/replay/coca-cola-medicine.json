@@ -1,0 +1,389 @@
+{
+  "ResearchDossier": {
+    "topic": "Coca-Cola was sold as a medicine",
+    "summary": "Pemberton's French Wine Coca was a nerve tonic. In 1886, when Atlanta and Fulton County passed prohibition legislation, Pemberton developed Coca-Cola as a non-alcoholic version. It was first sold at Jacob's Pharmacy in Atlanta on May 8, 1886, at five cents a glass. Pemberton claimed it cured morphine addiction, indigestion, nerve disorders, headaches and impotence. The name refers to coca leaves and kola nuts. In 1888 Asa Griggs Candler bought the rights.",
+    "angle": "A pharmacy tonic that became a soft drink.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Pemberton's French Wine Coca was a nerve tonic; when Atlanta passed prohibition in 1886, he developed Coca-Cola as a non-alcoholic version.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+            "title": "Coca-Cola - Wikipedia",
+            "quote": "a non-alcoholic version of Pemberton's French Wine Coca"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "Coca-Cola was first sold at Jacob's Pharmacy in Atlanta on May 8, 1886, at five cents a glass.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+            "title": "Coca-Cola - Wikipedia",
+            "quote": "at Jacob's Pharmacy in Atlanta, Georgia, on May 8, 1886"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "Pemberton claimed it cured morphine addiction, indigestion, nerve disorders, headaches and impotence.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+            "title": "Coca-Cola - Wikipedia",
+            "quote": "morphine addiction, indigestion, nerve disorders, headaches, and impotence"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "The name refers to coca leaves and kola nuts.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+            "title": "Coca-Cola - Wikipedia",
+            "quote": "coca leaves and kola nuts"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c5",
+        "text": "In 1888 Pemberton sold the ownership rights to businessman Asa Griggs Candler.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+            "title": "Coca-Cola - Wikipedia",
+            "quote": "sold the ownership rights to Asa Griggs Candler"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Coca-Cola Started as a Medicine",
+    "cta": "Coke or Pepsi? Pick one.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "Coca-Cola was first sold as a medicine.",
+            "emphasis": [
+              "medicine."
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "It started as a wine. John Pemberton's French Wine Coca, sold as a nerve tonic.",
+            "emphasis": [
+              "tonic."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "In 1886, Atlanta banned alcohol. So Pemberton made a version without it.",
+            "emphasis": [
+              "without"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l4",
+            "text": "On May 8, 1886, it went on sale at Jacob's Pharmacy in Atlanta. Five cents a glass.",
+            "emphasis": [
+              "Pharmacy"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l5",
+            "text": "He claimed it cured headaches, indigestion, nerve disorders, even morphine addiction.",
+            "emphasis": [
+              "morphine"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l6",
+            "text": "And the name? Its two key ingredients. Coca leaves, and kola nuts.",
+            "emphasis": [
+              "kola"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l7",
+            "text": "In 1888, businessman Asa Candler bought the rights.",
+            "emphasis": [
+              "Candler"
+            ],
+            "claimIds": [
+              "c5"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Coke or Pepsi? Pick one.",
+            "emphasis": [
+              "one."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:15574137",
+            "prompt": "a vintage Coca-Cola glass bottle",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.45
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "pill",
+            "label": "SOLD AS MEDICINE",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "medicine."
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:14837988",
+            "prompt": "antique apothecary bottles",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "A nerve tonic"
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "wine-off",
+            "label": "ATLANTA BANS ALCOHOL, 1886",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "typewriter",
+          "lead": "first glass, May 8, 1886:",
+          "highlight": "5¢",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l4",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:10051525",
+            "prompt": "an antique pharmacy cabinet",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Jacob's Pharmacy, Atlanta"
+        },
+        "anchor": "Pharmacy"
+      },
+      {
+        "id": "sh7",
+        "lineId": "l5",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "stethoscope",
+            "label": "CURES EVERYTHING?",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "l6",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "leaf",
+            "title": "COCA",
+            "label": "Leaves"
+          },
+          "right": {
+            "icon": "nut",
+            "title": "KOLA",
+            "label": "Nuts"
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "l7",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:15205136",
+            "prompt": "glasses of Coca-Cola",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "cup-soda",
+            "title": "COKE",
+            "label": ""
+          },
+          "right": {
+            "icon": "cup-soda",
+            "title": "PEPSI",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh11",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "one."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "Coca-Cola Started as a Medicine",
+    "description": "Coca-Cola was first sold as a medicine.\nIt began as John Pemberton's French Wine Coca, a nerve tonic. When Atlanta banned alcohol in 1886, he made a version without it, first sold at Jacob's Pharmacy on May 8, 1886, for five cents a glass. He claimed it cured headaches, indigestion and even morphine addiction.\nSources: Coca-Cola - Wikipedia",
+    "hashtags": [
+      "cocacola",
+      "history",
+      "pharmacy"
+    ],
+    "keywords": [
+      "coca cola started as medicine",
+      "coca cola history",
+      "John Pemberton",
+      "French Wine Coca",
+      "Jacob's Pharmacy 1886"
+    ],
+    "hook": "Coca-Cola was first sold as a medicine.",
+    "altText": "Motion-graphics explainer on Coca-Cola's origin as a patent medicine.",
+    "pinnedComment": "Coke or Pepsi? Pick one.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "title": "Coca-Cola - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

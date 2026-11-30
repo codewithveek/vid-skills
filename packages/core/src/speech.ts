@@ -153,6 +153,10 @@ function speakToken(tok: string, prev: string, next: string): string | null {
     if (looksYear) out = yearWords(Number(core));
   }
 
+  // Day after a month name: "May 8," / "June 26" → "May eighth" / "June twenty-sixth".
+  if (!out && /^[A-Z]/.test(prev) && MONTHS.test(prev.replace(/[^\w.]/g, "")) && /^\d{1,2}$/.test(core) && Number(core) >= 1 && Number(core) <= 31) {
+    out = ordinal(Number(core));
+  }
   // Ordinals: 1st, 22nd, 103rd
   if (!out) {
     const o = /^(\d{1,9})(st|nd|rd|th)$/i.exec(core);

@@ -1,0 +1,323 @@
+{
+  "ResearchDossier": {
+    "topic": "The Slinky started with a falling spring",
+    "summary": "The Slinky was invented and developed by naval engineer Richard T. James in 1943, after he saw a spring 'stepping' downward after being knocked off a shelf. He thought that with the right steel and tension he could make it walk. It was demonstrated at Gimbels in Philadelphia on November 27, 1945, at $1 each; the first 400 sold in 90 minutes. About 300 million were sold in its first 60 years.",
+    "angle": "An accident that walks downstairs.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In 1943 naval engineer Richard James saw a spring 'stepping' downward after being knocked off a shelf.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Slinky",
+            "title": "Slinky - Wikipedia",
+            "quote": "observed a spring 'stepping' downward after being knocked off a shelf"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "He thought with the right property of steel and tension, he could make it walk.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Slinky",
+            "title": "Slinky - Wikipedia",
+            "quote": "I could make it walk"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "It was demonstrated at Gimbels in Philadelphia in November 1945 at $1 each; the first 400 sold in 90 minutes.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Slinky",
+            "title": "Slinky - Wikipedia",
+            "quote": "the first 400 units were sold in 90 minutes"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "About 300 million Slinkys were sold in its first 60 years.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Slinky",
+            "title": "Slinky - Wikipedia",
+            "quote": "In its first 60 years, about 300 million Slinkys were sold."
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "The Slinky Fell Off a Shelf",
+    "cta": "Did your Slinky ever make it down the stairs? Yes or no.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "The Slinky started with a spring falling off a shelf.",
+            "emphasis": [
+              "falling"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In 1943, naval engineer Richard James knocked a spring off a shelf, and watched it step its way down.",
+            "emphasis": [
+              "step"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "He thought: with the right steel and the right tension, I could make it walk.",
+            "emphasis": [
+              "walk."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "In November 1945, he showed it off at Gimbels department store in Philadelphia. One dollar each.",
+            "emphasis": [
+              "dollar"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "The first four hundred sold in ninety minutes.",
+            "emphasis": [
+              "ninety"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l6",
+            "text": "In its first sixty years, about three hundred million were sold.",
+            "emphasis": [
+              "million"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Did your Slinky ever make it down the stairs? Yes or no.",
+            "emphasis": [
+              "no."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:7123078",
+            "prompt": "a hand holding a pink slinky",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "naval engineer,",
+          "highlight": "1943",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:7123081",
+            "prompt": "close-up of coiled slinky toys",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        },
+        "anchor": "knocked"
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "footprints",
+            "label": "MAKE IT WALK",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Philadelphia, 1945:",
+          "highlight": "$1",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "stat",
+          "value": "400",
+          "caption": "sold in 90 minutes",
+          "sourceClaimId": "c3"
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:7123048",
+            "prompt": "pastel slinky toys standing up",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "300 million sold"
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "check",
+            "title": "YES",
+            "label": ""
+          },
+          "right": {
+            "icon": "x",
+            "title": "NO",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "no."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "The Slinky Was Invented When a Spring Fell Off a Shelf",
+    "description": "The Slinky started with a spring falling off a shelf.\nIn 1943, naval engineer Richard James knocked a spring off a shelf and watched it step its way down. He thought he could make it walk. In November 1945 he showed it at Gimbels in Philadelphia for a dollar each, and the first 400 sold in 90 minutes.\nSources: Slinky - Wikipedia",
+    "hashtags": [
+      "slinky",
+      "toys",
+      "inventions"
+    ],
+    "keywords": [
+      "slinky invented by accident",
+      "slinky history",
+      "Richard James slinky",
+      "Gimbels 1945 slinky",
+      "who invented the slinky"
+    ],
+    "hook": "The Slinky started with a spring falling off a shelf.",
+    "altText": "Motion-graphics explainer on how the Slinky was invented.",
+    "pinnedComment": "Did your Slinky ever make it down the stairs? Yes or no.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Slinky",
+        "title": "Slinky - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

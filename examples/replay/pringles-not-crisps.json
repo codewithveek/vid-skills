@@ -1,0 +1,327 @@
+{
+  "ResearchDossier": {
+    "topic": "Pringles argued they aren't potato crisps",
+    "summary": "Pringles have about 42% potato content, the remainder being wheat starch and flours (corn and rice) with vegetable oils and seasoning. In the UK potato crisps carry VAT. A VAT tribunal ruled against Procter & Gamble, but in July 2008 the High Court accepted that Pringles were not crisps, partly because the shape is not found in nature. In May 2009 the Court of Appeal reversed that. Inventor Fredric Baur's children placed part of his ashes in a Pringles can in his grave.",
+    "angle": "A snack that argued it wasn't a snack.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Pringles have about 42% potato content, the rest being wheat starch and corn and rice flours with oil and seasoning.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Pringles",
+            "title": "Pringles - Wikipedia",
+            "quote": "about 42% potato content"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "In July 2008 the High Court accepted Procter & Gamble's argument that Pringles were not crisps, partly because their shape is not found in nature.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Pringles",
+            "title": "Pringles - Wikipedia",
+            "quote": "not found in nature"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "In May 2009 the Court of Appeal reversed the earlier decision.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Pringles",
+            "title": "Pringles - Wikipedia",
+            "quote": "In May 2009, the Court of Appeal reversed the earlier decision."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "Part of inventor Fredric Baur's ashes were buried in a Pringles can.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Pringles",
+            "title": "Pringles - Wikipedia",
+            "quote": "placing part of his cremated remains in a Pringles container"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Pringles Said They Aren't Crisps",
+    "cta": "Crisp or not a crisp? Vote below.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "Pringles went to court to argue they aren't potato crisps.",
+            "emphasis": [
+              "aren't"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In the UK, potato crisps are taxed. So this was worth a lot of money.",
+            "emphasis": [
+              "taxed."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "And Pringles are only about forty-two percent potato. The rest is mostly wheat, corn and rice.",
+            "emphasis": [
+              "forty-two"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l4",
+            "text": "In 2008, the High Court agreed. Their shape isn't found in nature, so they're not crisps.",
+            "emphasis": [
+              "nature,"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "In 2009, the Court of Appeal reversed it. Pringles are crisps. Taxed.",
+            "emphasis": [
+              "reversed"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l6",
+            "text": "And the man who designed the can? Part of his ashes were buried in one.",
+            "emphasis": [
+              "ashes"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Crisp or not a crisp? Vote below.",
+            "emphasis": [
+              "below."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:14407522",
+            "prompt": "a can of Pringles",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.45
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l2",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "receipt",
+            "label": "CRISPS ARE TAXED",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh3",
+        "lineId": "l3",
+        "scene": {
+          "type": "stat",
+          "value": "42%",
+          "caption": "potato in a Pringle",
+          "sourceClaimId": "c1"
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l4",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:18961897",
+            "prompt": "stacked saddle-shaped crisps",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Not found in nature?"
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Court of Appeal, 2009:",
+          "highlight": "crisps",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l6",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:6941047",
+            "prompt": "a pile of golden crisps",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        }
+      },
+      {
+        "id": "sh6b",
+        "lineId": "l6",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "cylinder",
+            "label": "BURIED IN A PRINGLES CAN",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "Part"
+      },
+      {
+        "id": "sh8",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "check",
+            "title": "CRISP",
+            "label": ""
+          },
+          "right": {
+            "icon": "x",
+            "title": "NOT A CRISP",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "below."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "Pringles Went to Court to Prove They Aren't Crisps",
+    "description": "Pringles went to court to argue they aren't potato crisps.\nIn the UK, crisps are taxed, and Pringles are only about 42% potato. In 2008 the High Court agreed they weren't crisps, partly because their shape isn't found in nature. In 2009 the Court of Appeal reversed it. And part of the inventor's ashes were buried in a Pringles can.\nSources: Pringles - Wikipedia",
+    "hashtags": [
+      "pringles",
+      "crisps",
+      "foodfacts"
+    ],
+    "keywords": [
+      "are pringles crisps",
+      "pringles VAT case",
+      "pringles 42% potato",
+      "pringles court of appeal",
+      "pringles inventor buried in can"
+    ],
+    "hook": "Pringles went to court to argue they aren't potato crisps.",
+    "altText": "Motion-graphics explainer on the UK Pringles VAT case.",
+    "pinnedComment": "Crisp or not a crisp? Vote below.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pringles",
+        "title": "Pringles - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

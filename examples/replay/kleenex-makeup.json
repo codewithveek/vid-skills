@@ -1,0 +1,327 @@
+{
+  "ResearchDossier": {
+    "topic": "Kleenex was made for makeup",
+    "summary": "Kleenex began in WWI when the Cellucotton Company developed a crepe paper gas mask filter. The 1924 product was called Kleenex and marketed as a cold cream remover. By the 1930s it was marketed with the slogan 'Don't Carry a Cold in Your Pocket', and its use as a disposable handkerchief became predominant.",
+    "angle": "Customers turned a makeup wipe into a tissue.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Kleenex began during the First World War when the Cellucotton Company developed a crepe paper gas mask filter.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Kleenex",
+            "title": "Kleenex - Wikipedia",
+            "quote": "developed a crepe paper gas mask filter"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "The 1924 product was called Kleenex and marketed as a cold cream remover.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Kleenex",
+            "title": "Kleenex - Wikipedia",
+            "quote": "marketed as a cold cream remover"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "By the 1930s Kleenex was marketed with the slogan 'Don't Carry a Cold in Your Pocket', and its use as a disposable handkerchief became predominant.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Kleenex",
+            "title": "Kleenex - Wikipedia",
+            "quote": "Don't Carry a Cold in Your Pocket"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Kleenex Was Made for Makeup",
+    "cta": "Do you still call every tissue a Kleenex? Yes or no.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "Kleenex wasn't made for your nose. It was made for your makeup.",
+            "emphasis": [
+              "makeup."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "During World War One, its maker developed a soft crepe paper for gas mask filters.",
+            "emphasis": [
+              "gas"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "In 1924, they turned it into Kleenex, and sold it to wipe off cold cream.",
+            "emphasis": [
+              "cold"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "But that's not how most people ended up using it.",
+            "emphasis": [
+              "not"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "By the 1930s, the slogan was: Don't carry a cold in your pocket.",
+            "emphasis": [
+              "cold"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l6",
+            "text": "The handkerchief job took over. The makeup job was mostly forgotten.",
+            "emphasis": [
+              "forgotten."
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Do you still call every tissue a Kleenex? Yes or no.",
+            "emphasis": [
+              "no."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:9246297",
+            "prompt": "a woman wiping lipstick off with a tissue",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.4
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "World War One:",
+          "highlight": "gas mask filters",
+          "cps": 12
+        }
+      },
+      {
+        "id": "sh3",
+        "lineId": "l3",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Kleenex, launched:",
+          "highlight": "1924",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:9246298",
+            "prompt": "a woman wiping her face with a cloth",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Made to remove cold cream"
+        },
+        "anchor": "wipe"
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:4113973",
+            "prompt": "a man with a cold, tissue box beside him",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "1930s slogan:",
+          "highlight": "Don't carry a cold in your pocket",
+          "cps": 16
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:39071419",
+            "prompt": "a tissue box on a table",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        }
+      },
+      {
+        "id": "sh7b",
+        "lineId": "l6",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "sparkles",
+            "label": "THE MAKEUP JOB, FORGOTTEN",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        },
+        "anchor": "makeup"
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "check",
+            "title": "YES",
+            "label": ""
+          },
+          "right": {
+            "icon": "x",
+            "title": "NO",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "no."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "Kleenex Was Invented to Remove Makeup",
+    "description": "Kleenex wasn't made for your nose. It was made for your makeup.\nIt grew out of a crepe paper developed for World War One gas mask filters. In 1924 it was sold as Kleenex, to wipe off cold cream. By the 1930s, the ads said \"Don't carry a cold in your pocket\", and the handkerchief job took over.\nSources: Kleenex - Wikipedia",
+    "hashtags": [
+      "kleenex",
+      "inventions",
+      "history"
+    ],
+    "keywords": [
+      "kleenex history",
+      "kleenex invented for makeup",
+      "why is kleenex called kleenex",
+      "cold cream remover",
+      "tissue history"
+    ],
+    "hook": "Kleenex wasn't made for your nose. It was made for your makeup.",
+    "altText": "Motion-graphics explainer on how Kleenex started as a makeup remover.",
+    "pinnedComment": "Do you still call every tissue a Kleenex? Yes or no.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kleenex",
+        "title": "Kleenex - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

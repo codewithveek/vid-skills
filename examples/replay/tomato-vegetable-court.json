@@ -1,0 +1,323 @@
+{
+  "ResearchDossier": {
+    "topic": "The Supreme Court ruled tomatoes are vegetables",
+    "summary": "The Tariff Act of 1883 required a tax on imported vegetables but not fruit. John Nix & Co., a New York produce firm, sued collector Edward Hedden to recover duties, arguing tomatoes are fruit. On May 10, 1893, the Supreme Court, in a unanimous opinion by Justice Horace Gray, held tomatoes are vegetables because they are usually eaten as a main course rather than as dessert.",
+    "angle": "Botany lost to dinner.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The Tariff Act of 1883 required a tax on imported vegetables, but not fruit.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Nix_v._Hedden",
+            "title": "Nix v. Hedden - Wikipedia",
+            "quote": "requiring a tax to be paid on imported vegetables, but not fruit."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "John Nix & Co. sued the Collector of the Port of New York, Edward Hedden, to recover duties, arguing tomatoes are fruit.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Nix_v._Hedden",
+            "title": "Nix v. Hedden - Wikipedia",
+            "quote": "Nix"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "On May 10, 1893, the Supreme Court unanimously ruled tomatoes are vegetables, as they are usually eaten as a main course instead of as dessert.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Nix_v._Hedden",
+            "title": "Nix v. Hedden - Wikipedia",
+            "quote": "were usually eaten as a main course instead of being eaten as a dessert"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Court Ruled Tomatoes Are Vegetables",
+    "cta": "Fruit or vegetable? Pick one.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "A tomato is a fruit. The US Supreme Court said it's a vegetable.",
+            "emphasis": [
+              "vegetable."
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In 1883, America put a tax on imported vegetables, but not on fruit.",
+            "emphasis": [
+              "fruit."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "A New York produce firm, John Nix and Company, sued to get its tomato tax back.",
+            "emphasis": [
+              "back."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l4",
+            "text": "Their argument: botanically, a tomato is a fruit.",
+            "emphasis": [
+              "fruit."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "In 1893, the Supreme Court ruled against them. Unanimously.",
+            "emphasis": [
+              "Unanimously."
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l6",
+            "text": "People eat tomatoes with the main course, not for dessert. So for tax, it's a vegetable.",
+            "emphasis": [
+              "vegetable."
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Fruit or vegetable? Pick one.",
+            "emphasis": [
+              "one."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:30309038",
+            "prompt": "ripe tomatoes on the vine",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.45
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "apple",
+            "title": "FRUIT",
+            "label": "Botany"
+          },
+          "right": {
+            "icon": "carrot",
+            "title": "VEGETABLE",
+            "label": "Supreme Court"
+          },
+          "winner": "right"
+        },
+        "anchor": "Supreme"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "tariff on vegetables:",
+          "highlight": "1883",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:31325636",
+            "prompt": "a bunch of red tomatoes",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "leaf",
+            "label": "BOTANICALLY A FRUIT",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:6077189",
+            "prompt": "a judge's gavel",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Supreme Court, 1893"
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "utensils",
+            "label": "MAIN COURSE, NOT DESSERT",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "apple",
+            "title": "FRUIT",
+            "label": ""
+          },
+          "right": {
+            "icon": "carrot",
+            "title": "VEGETABLE",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "one."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "The Supreme Court Ruled Tomatoes Are Vegetables",
+    "description": "A tomato is a fruit. The US Supreme Court said it's a vegetable.\nIn 1883 the US taxed imported vegetables but not fruit. A New York produce firm, John Nix & Co., sued to get its tomato tax back, arguing tomatoes are botanically fruit. In 1893 the Supreme Court ruled against them unanimously: people eat tomatoes with the main course, not for dessert.\nSources: Nix v. Hedden - Wikipedia",
+    "hashtags": [
+      "tomato",
+      "supremecourt",
+      "foodfacts"
+    ],
+    "keywords": [
+      "is a tomato a fruit",
+      "Nix v. Hedden",
+      "tomato vegetable supreme court",
+      "tomato fruit or vegetable",
+      "1893 tomato ruling"
+    ],
+    "hook": "A tomato is a fruit. The US Supreme Court said it's a vegetable.",
+    "altText": "Motion-graphics explainer on the 1893 Supreme Court case that made tomatoes vegetables.",
+    "pinnedComment": "Fruit or vegetable? Pick one.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nix_v._Hedden",
+        "title": "Nix v. Hedden - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

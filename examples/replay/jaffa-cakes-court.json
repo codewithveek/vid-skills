@@ -1,0 +1,326 @@
+{
+  "ResearchDossier": {
+    "topic": "A court had to decide if Jaffa Cakes are cakes",
+    "summary": "In the UK, VAT is payable on chocolate-covered biscuits but not on cakes. In 1991 a VAT tribunal heard whether Jaffa Cakes were cakes or biscuits. McVitie's produced a 12-inch Jaffa Cake and argued cakes harden when stale while biscuits go soft. The tribunal ruled Jaffa Cakes were legally cakes.",
+    "angle": "A tax case settled by staleness.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "VAT is payable on chocolate-covered biscuits, but not on cakes.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Jaffa_Cakes",
+            "title": "Jaffa Cakes - Wikipedia",
+            "quote": "VAT is payable on chocolate-covered biscuits, but not on cakes of any kind."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "In 1991 a VAT tribunal heard the case; McVitie's produced a 12-inch Jaffa Cake.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Jaffa_Cakes",
+            "title": "Jaffa Cakes - Wikipedia",
+            "quote": "McVitie's produced a 12-inch Jaffa Cake"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "McVitie's argued cakes harden as they go stale while biscuits go soft; the tribunal ruled Jaffa Cakes were legally cakes.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Jaffa_Cakes",
+            "title": "Jaffa Cakes - Wikipedia",
+            "quote": "cakes harden as they go stale while biscuits go soft"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "A Court Decided Jaffa Cakes Are Cakes",
+    "cta": "Cake or biscuit? One word.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "A British court had to decide if Jaffa Cakes are cakes or biscuits.",
+            "emphasis": [
+              "biscuits."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "It's about tax. In the UK, chocolate-covered biscuits carry VAT. Cakes don't.",
+            "emphasis": [
+              "don't."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "In 1991, the question went to a VAT tribunal.",
+            "emphasis": [
+              "tribunal."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l4",
+            "text": "McVitie's even made a twelve-inch Jaffa Cake, to show that size doesn't matter.",
+            "emphasis": [
+              "twelve-inch"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "Their key argument: cakes go hard when they go stale. Biscuits go soft.",
+            "emphasis": [
+              "soft."
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l6",
+            "text": "Jaffa Cakes go hard. So the tribunal ruled they're cakes.",
+            "emphasis": [
+              "cakes."
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Cake or biscuit? One word.",
+            "emphasis": [
+              "word."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:12336410",
+            "prompt": "a bowl of chocolate-covered biscuits",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "cake-slice",
+            "title": "CAKE",
+            "label": ""
+          },
+          "right": {
+            "icon": "cookie",
+            "title": "BISCUIT",
+            "label": ""
+          },
+          "winner": "none"
+        },
+        "anchor": "cakes"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "cookie",
+            "title": "BISCUIT",
+            "label": "Taxed"
+          },
+          "right": {
+            "icon": "cake-slice",
+            "title": "CAKE",
+            "label": "Tax-free"
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "typewriter",
+          "lead": "VAT tribunal:",
+          "highlight": "1991",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "stat",
+          "value": "12 in",
+          "caption": "the giant Jaffa Cake made for the case",
+          "sourceClaimId": "c2"
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "cake-slice",
+            "title": "STALE CAKE",
+            "label": "Goes hard"
+          },
+          "right": {
+            "icon": "cookie",
+            "title": "STALE BISCUIT",
+            "label": "Goes soft"
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:6077189",
+            "prompt": "a judge's gavel",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Ruled: cake"
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "cake-slice",
+            "title": "CAKE",
+            "label": ""
+          },
+          "right": {
+            "icon": "cookie",
+            "title": "BISCUIT",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "word."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "A UK Court Had to Decide If Jaffa Cakes Are Cakes",
+    "description": "A British court had to decide if Jaffa Cakes are cakes or biscuits.\nIn the UK, chocolate-covered biscuits carry VAT and cakes don't. At a 1991 VAT tribunal, McVitie's made a 12-inch Jaffa Cake and argued that stale cakes go hard while stale biscuits go soft. Jaffa Cakes go hard, so the tribunal ruled they're cakes.\nSources: Jaffa Cakes - Wikipedia",
+    "hashtags": [
+      "jaffacakes",
+      "cakeorbiscuit",
+      "ukfood"
+    ],
+    "keywords": [
+      "are jaffa cakes cakes or biscuits",
+      "jaffa cake VAT case",
+      "jaffa cakes tribunal 1991",
+      "cake or biscuit test",
+      "McVitie's jaffa cake"
+    ],
+    "hook": "A British court had to decide if Jaffa Cakes are cakes or biscuits.",
+    "altText": "Motion-graphics explainer on the 1991 Jaffa Cakes VAT tribunal.",
+    "pinnedComment": "Cake or biscuit? One word.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Jaffa_Cakes",
+        "title": "Jaffa Cakes - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

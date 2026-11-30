@@ -1,0 +1,343 @@
+{
+  "ResearchDossier": {
+    "topic": "Listerine was once sold as a floor cleaner",
+    "summary": "Listerine was developed in 1879 by Joseph Lawrence in St. Louis as a surgical antiseptic and named after Joseph Lister. It was sold, in distilled form, as both a floor cleaner and a cure for gonorrhea. It was promoted to dentists in 1895 and became the first over-the-counter mouthwash in the US in 1914. It became a success in the 1920s when pitched as a solution for chronic halitosis.",
+    "angle": "A surgical antiseptic that sold the fear of bad breath.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Listerine was developed in 1879 by Joseph Lawrence as a surgical antiseptic, named in honor of Joseph Lister.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Listerine",
+            "title": "Listerine - Wikipedia",
+            "quote": "Listerine was developed in 1879 by Joseph Lawrence"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "It was sold, in distilled form, as both a floor cleaner and a cure for gonorrhea.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Listerine",
+            "title": "Listerine - Wikipedia",
+            "quote": "both a floor cleaner and a cure for gonorrhea"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "It was promoted to dentists in 1895 and became the first over-the-counter mouthwash sold in the US in 1914.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Listerine",
+            "title": "Listerine - Wikipedia",
+            "quote": "the first over-the-counter mouthwash sold in the United States, in 1914"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "It became a success in the 1920s when pitched as a solution for 'chronic halitosis'.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Listerine",
+            "title": "Listerine - Wikipedia",
+            "quote": "chronic halitosis"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Listerine Was Sold as Floor Cleaner",
+    "cta": "Mouthwash every day, or never? Pick one.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "Listerine was once sold as a floor cleaner.",
+            "emphasis": [
+              "floor"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In 1879, chemist Joseph Lawrence made it as a surgical antiseptic, named after the surgeon Joseph Lister.",
+            "emphasis": [
+              "Lister."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "It was also sold as a floor cleaner. And as a cure for gonorrhea.",
+            "emphasis": [
+              "gonorrhea."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "Dentists got it in 1895. And in 1914, it became America's first mouthwash sold over the counter.",
+            "emphasis": [
+              "mouthwash"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "But it only took off in the 1920s, when the ads warned about chronic halitosis.",
+            "emphasis": [
+              "halitosis."
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l6",
+            "text": "It didn't just sell mouthwash. It sold the fear of bad breath.",
+            "emphasis": [
+              "fear"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Mouthwash every day, or never? Pick one.",
+            "emphasis": [
+              "one."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:8279511",
+            "prompt": "a woman holding a glass of blue liquid",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.4
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "spray-can",
+            "label": "A FLOOR CLEANER",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        },
+        "anchor": "floor"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "surgical antiseptic:",
+          "highlight": "1879",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l2",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:14837988",
+            "prompt": "antique apothecary bottles",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Named after Joseph Lister"
+        },
+        "anchor": "named"
+      },
+      {
+        "id": "sh5",
+        "lineId": "l3",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "biohazard",
+            "label": "A GONORRHEA CURE?",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l4",
+        "scene": {
+          "type": "typewriter",
+          "lead": "first over-the-counter mouthwash:",
+          "highlight": "1914",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l5",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:7623584",
+            "prompt": "a hand reaching for a glass in a bathroom",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "1920s ads: halitosis"
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "l6",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "wind",
+            "label": "THE FEAR OF BAD BREATH",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "calendar-check",
+            "title": "EVERY DAY",
+            "label": ""
+          },
+          "right": {
+            "icon": "x",
+            "title": "NEVER",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "one."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "Listerine Was Once Sold as a Floor Cleaner",
+    "description": "Listerine was once sold as a floor cleaner.\nJoseph Lawrence made it in 1879 as a surgical antiseptic, named after Joseph Lister. It was also sold as a floor cleaner and a cure for gonorrhea. In 1914 it became America's first over-the-counter mouthwash, but it only took off in the 1920s, when ads warned about \"chronic halitosis\".\nSources: Listerine - Wikipedia",
+    "hashtags": [
+      "listerine",
+      "marketing",
+      "history"
+    ],
+    "keywords": [
+      "listerine floor cleaner",
+      "listerine history",
+      "chronic halitosis ads",
+      "Joseph Lister Listerine",
+      "first mouthwash"
+    ],
+    "hook": "Listerine was once sold as a floor cleaner.",
+    "altText": "Motion-graphics explainer on Listerine's surprising early uses.",
+    "pinnedComment": "Mouthwash every day, or never? Pick one.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Listerine",
+        "title": "Listerine - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

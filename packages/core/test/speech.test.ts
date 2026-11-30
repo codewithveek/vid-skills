@@ -16,6 +16,9 @@ describe("speech normalization", () => {
     expect(toSpeech("By 2004, a new standard").spoken).toBe("By two thousand four, a new standard");
     expect(toSpeech("In 1920, a Detroit signal").spoken).toBe("In nineteen twenty, a Detroit signal");
     expect(toSpeech("shipping IBM 1401 computers").spoken).toBe("shipping IBM fourteen oh one computers");
+    expect(toSpeech("On May 8, 1886, it went on sale").spoken).toBe("On May eighth, eighteen eighty-six, it went on sale");
+    expect(toSpeech("On June 26, 1974, in Troy").spoken).toBe("On June twenty-sixth, nineteen seventy-four, in Troy");
+    expect(toSpeech("you may 3 times").spoken).toBe("you may three times");
     expect(toSpeech("a Boeing 747 jet").spoken).not.toContain("seven forty-seven");
     expect(toSpeech("on 2 January 1869 it exploded").spoken).toBe("on two January eighteen sixty-nine it exploded");
     expect(toSpeech("Sony made the last ones in 2011.").spoken).toBe("Sony made the last ones in twenty eleven.");

@@ -1,0 +1,345 @@
+{
+  "ResearchDossier": {
+    "topic": "A melted candy bar gave us the microwave",
+    "summary": "In 1945 Percy Spencer, an engineer at Raytheon, noticed that microwaves from an active radar set had started to melt a candy bar in his pocket (according to legend). The first food deliberately cooked was popcorn; the second was an egg, which exploded in a co-worker's face. Raytheon filed a patent on October 8, 1945. In 1947 Raytheon built the Radarange, the first commercially available microwave oven, almost 1.8 m tall and 340 kg.",
+    "angle": "A radar accident in your kitchen.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In 1945 Percy Spencer at Raytheon noticed microwaves from an active radar set had started to melt a candy bar in his pocket; the story is told as legend.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+            "title": "Microwave oven - Wikipedia",
+            "quote": "started to melt a candy bar he had in his pocket"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Percy_Spencer",
+            "title": "Percy Spencer - Wikipedia",
+            "quote": "According to legend"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "c2",
+        "text": "The first food deliberately cooked was popcorn; the second was an egg, which exploded.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+            "title": "Microwave oven - Wikipedia",
+            "quote": "The first food deliberately cooked by Spencer was popcorn"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "Raytheon filed a patent application on October 8, 1945.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+            "title": "Microwave oven - Wikipedia",
+            "quote": "On October 8, 1945, Raytheon filed a United States patent application"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "In 1947 Raytheon's Radarange, the first commercial microwave oven, was almost 1.8 m tall and weighed 340 kg (750 lb).",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+            "title": "Microwave oven - Wikipedia",
+            "quote": "It was almost 1.8 metres (5 ft 11 in) tall, and weighed 340 kilograms (750 lb)."
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "A Candy Bar Gave Us the Microwave",
+    "cta": "Microwave popcorn or stovetop? Pick a side.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "A melted candy bar gave us the microwave oven.",
+            "emphasis": [
+              "melted"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "The story goes: in 1945, engineer Percy Spencer was working on radar at Raytheon.",
+            "emphasis": [
+              "radar"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "Standing near an active radar set, he noticed the candy bar in his pocket had melted.",
+            "emphasis": [
+              "melted."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "So he tried popcorn. It popped. Then an egg. It exploded in a co-worker's face.",
+            "emphasis": [
+              "exploded"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "Raytheon filed a patent that October.",
+            "emphasis": [
+              "patent"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l6",
+            "text": "The first microwave oven went on sale in 1947. It was almost six feet tall, and weighed seven hundred and fifty pounds.",
+            "emphasis": [
+              "six"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Microwave popcorn or stovetop? Pick a side.",
+            "emphasis": [
+              "side."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:4686822",
+            "prompt": "a retro microwave in a kitchen",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Raytheon,",
+          "highlight": "1945",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "radar",
+            "label": "RADAR ENGINEER",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        },
+        "anchor": "radar"
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "candy",
+            "label": "A MELTED CANDY BAR",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:7603987",
+            "prompt": "freshly popped popcorn",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        }
+      },
+      {
+        "id": "sh5b",
+        "lineId": "l4",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "egg",
+            "label": "THE EGG EXPLODED",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        },
+        "anchor": "Then"
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "patent filed:",
+          "highlight": "Oct 8, 1945",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "stat",
+          "value": "750 lb",
+          "caption": "the first microwave oven, 1947",
+          "sourceClaimId": "c4"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "microwave",
+            "title": "MICROWAVE",
+            "label": ""
+          },
+          "right": {
+            "icon": "flame",
+            "title": "STOVETOP",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "side."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "A Melted Candy Bar Gave Us the Microwave",
+    "description": "A melted candy bar gave us the microwave oven.\nThe story goes that in 1945, Raytheon engineer Percy Spencer noticed a candy bar in his pocket melting near an active radar set. He tried popcorn, which popped, then an egg, which exploded. The first microwave oven went on sale in 1947: almost six feet tall and 750 pounds.\nSources: Microwave oven - Wikipedia, Percy Spencer - Wikipedia",
+    "hashtags": [
+      "microwave",
+      "inventions",
+      "science"
+    ],
+    "keywords": [
+      "who invented the microwave",
+      "microwave invented by accident",
+      "Percy Spencer candy bar",
+      "Radarange 1947",
+      "microwave history"
+    ],
+    "hook": "A melted candy bar gave us the microwave oven.",
+    "altText": "Motion-graphics explainer on how the microwave oven was discovered.",
+    "pinnedComment": "Microwave popcorn or stovetop? Pick a side.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+        "title": "Microwave oven - Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Percy_Spencer",
+        "title": "Percy Spencer - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

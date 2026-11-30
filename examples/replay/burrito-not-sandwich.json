@@ -1,0 +1,346 @@
+{
+  "ResearchDossier": {
+    "topic": "A court ruled a burrito is not a sandwich",
+    "summary": "In 2006 a Massachusetts court considered whether a burrito restaurant breached another restaurant's lease clause banning other 'sandwich' shops. It ruled that a sandwich includes at least two slices of bread and that 'sandwich' is not commonly understood to include burritos, tacos and quesadillas. In 2024 an Indiana court ruled that tacos and burritos are 'Mexican-style sandwiches'.",
+    "angle": "Two courts, two answers.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In 2006, a Massachusetts court ruled on a lease clause banning other 'sandwich' shops when a restaurant selling burritos wanted to move in.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Sandwich",
+            "title": "Sandwich - Wikipedia",
+            "quote": "a no-compete clause in its lease prohibiting other"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "The 2006 Massachusetts court ruled that a sandwich includes at least two slices of bread.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Sandwich",
+            "title": "Sandwich - Wikipedia",
+            "quote": "a sandwich includes at least two slices of bread"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "The court found 'sandwich' is not commonly understood to include burritos, tacos, and quesadillas.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Sandwich",
+            "title": "Sandwich - Wikipedia",
+            "quote": "is not commonly understood to include burritos, tacos, and quesadillas"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "In 2024 an Indiana court ruled that tacos and burritos are Mexican-style sandwiches.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Sandwich",
+            "title": "Sandwich - Wikipedia",
+            "quote": "tacos and burritos are Mexican-style sandwiches"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "A Court Ruled Burritos Aren't Sandwiches",
+    "cta": "Is a burrito a sandwich? Yes or no.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "A court ruled that a burrito is not a sandwich.",
+            "emphasis": [
+              "not"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In 2006, a restaurant in a Massachusetts shopping centre had a lease that banned other sandwich shops.",
+            "emphasis": [
+              "sandwich"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "Then a burrito place wanted to move in. So, was it a sandwich shop?",
+            "emphasis": [
+              "sandwich"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "The court said a sandwich needs at least two slices of bread.",
+            "emphasis": [
+              "two"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "Burritos, tacos and quesadillas? Not sandwiches.",
+            "emphasis": [
+              "Not"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l6",
+            "text": "But in 2024, a court in Indiana ruled that tacos and burritos are Mexican-style sandwiches.",
+            "emphasis": [
+              "Mexican-style"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Is a burrito a sandwich? Yes or no.",
+            "emphasis": [
+              "no."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:18330007",
+            "prompt": "a hand holding a grilled burrito",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.45
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "gavel",
+            "label": "NOT A SANDWICH",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "not"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Massachusetts,",
+          "highlight": "2006",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l2",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "file-text",
+            "label": "NO OTHER SANDWICH SHOPS",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        },
+        "anchor": "lease"
+      },
+      {
+        "id": "sh5",
+        "lineId": "l3",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:18330013",
+            "prompt": "a grilled burrito in paper",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l4",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:19202817",
+            "prompt": "a club sandwich",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Two slices of bread"
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l5",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "sandwich",
+            "title": "SANDWICH",
+            "label": "Two slices"
+          },
+          "right": {
+            "icon": "x",
+            "title": "BURRITO",
+            "label": "Not a sandwich"
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "l6",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Indiana, 2024:",
+          "highlight": "Mexican-style sandwiches",
+          "cps": 14
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "check",
+            "title": "YES",
+            "label": ""
+          },
+          "right": {
+            "icon": "x",
+            "title": "NO",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "no."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "A Court Ruled a Burrito Is Not a Sandwich",
+    "description": "A court ruled that a burrito is not a sandwich.\nIn 2006, a Massachusetts restaurant's lease banned other sandwich shops, and then a burrito place wanted to move in. The court said a sandwich needs at least two slices of bread, so burritos, tacos and quesadillas aren't sandwiches. But in 2024, an Indiana court called tacos and burritos \"Mexican-style sandwiches\".\nSources: Sandwich - Wikipedia",
+    "hashtags": [
+      "burrito",
+      "sandwich",
+      "debate"
+    ],
+    "keywords": [
+      "is a burrito a sandwich",
+      "burrito sandwich court case",
+      "2006 burrito ruling",
+      "Mexican-style sandwich Indiana",
+      "what counts as a sandwich"
+    ],
+    "hook": "A court ruled that a burrito is not a sandwich.",
+    "altText": "Motion-graphics explainer on the court cases over whether a burrito is a sandwich.",
+    "pinnedComment": "Is a burrito a sandwich? Yes or no.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sandwich",
+        "title": "Sandwich - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

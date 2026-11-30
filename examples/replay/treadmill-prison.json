@@ -1,0 +1,349 @@
+{
+  "ResearchDossier": {
+    "topic": "The treadmill was invented as a punishment",
+    "summary": "Treadmills for punishment were introduced in 1818 by English engineer Sir William Cubitt, to cure prisoners' idleness and produce useful work. Prisoners walked in silence for six hours a day, effectively climbing 5,000 to 14,000 vertical feet. Treadwheels were abolished in Britain in 1902. The first American patent for a treadmill 'training machine' was issued on June 17, 1913.",
+    "angle": "From punishment to gym membership.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Treadmills for punishment were introduced in 1818 by English engineer William Cubitt, to cure prisoners' idleness.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Treadmill",
+            "title": "Treadmill - Wikipedia",
+            "quote": "Treadmills for punishment were introduced in 1818 by an English engineer named Sir William Cubitt"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "Prisoners walked in silence for six hours a day.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Penal_treadmill",
+            "title": "Penal treadmill - Wikipedia",
+            "quote": "They walked in silence for six hours a day"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "That was effectively climbing 5,000 to 14,000 vertical feet.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Treadmill",
+            "title": "Treadmill - Wikipedia",
+            "quote": "effectively climbing 5,000 to 14,000 vertical feet"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "Treadwheels were abolished in Britain in 1902.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Penal_treadmill",
+            "title": "Penal treadmill - Wikipedia",
+            "quote": "The use of treadwheels was abolished in Britain in 1902"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "c5",
+        "text": "The first American patent for a treadmill 'training machine' was issued on June 17, 1913.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Treadmill",
+            "title": "Treadmill - Wikipedia",
+            "quote": "was issued on June 17, 1913"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "The Treadmill Was a Punishment",
+    "cta": "Treadmill or running outside? Pick one.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "The treadmill was invented as a punishment for prisoners.",
+            "emphasis": [
+              "punishment"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In 1818, English engineer William Cubitt built a giant wheel with steps, to cure prisoners of idleness.",
+            "emphasis": [
+              "idleness."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "Prisoners walked it for six hours a day. In silence.",
+            "emphasis": [
+              "silence."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "That's like climbing up to fourteen thousand feet. Every day.",
+            "emphasis": [
+              "fourteen"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "Britain only abolished it in 1902.",
+            "emphasis": [
+              "1902."
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l6",
+            "text": "And in 1913, the first American patent turned it into a training machine.",
+            "emphasis": [
+              "training"
+            ],
+            "claimIds": [
+              "c5"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Treadmill or running outside? Pick one.",
+            "emphasis": [
+              "one."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:30704307",
+            "prompt": "a man running on a treadmill",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.45
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "lock",
+            "label": "MADE FOR PRISONERS",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "punishment"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "William Cubitt,",
+          "highlight": "1818",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l2",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "cog",
+            "label": "A GIANT WHEEL OF STEPS",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        },
+        "anchor": "giant"
+      },
+      {
+        "id": "sh5",
+        "lineId": "l3",
+        "scene": {
+          "type": "stat",
+          "value": "6 hrs",
+          "caption": "a day on the wheel, in silence",
+          "sourceClaimId": "c2"
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l4",
+        "scene": {
+          "type": "stat",
+          "value": "14,000 ft",
+          "caption": "climbed, on a long day",
+          "sourceClaimId": "c3"
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "abolished in Britain:",
+          "highlight": "1902",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "l6",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:5411023",
+            "prompt": "a row of treadmills facing a window",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Patent, 1913"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "dumbbell",
+            "title": "TREADMILL",
+            "label": ""
+          },
+          "right": {
+            "icon": "trees",
+            "title": "OUTSIDE",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "one."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "The Treadmill Was Invented to Punish Prisoners",
+    "description": "The treadmill was invented as a punishment for prisoners.\nIn 1818, English engineer William Cubitt built a giant stepped wheel to cure prisoners of idleness. They walked it six hours a day, in silence, climbing up to 14,000 feet. Britain abolished it in 1902, and in 1913 the first American patent turned it into a training machine.\nSources: Treadmill - Wikipedia, Penal treadmill - Wikipedia",
+    "hashtags": [
+      "treadmill",
+      "history",
+      "fitness"
+    ],
+    "keywords": [
+      "treadmill invented for prisoners",
+      "treadmill history",
+      "penal treadmill",
+      "William Cubitt treadwheel",
+      "treadmill punishment"
+    ],
+    "hook": "The treadmill was invented as a punishment for prisoners.",
+    "altText": "Motion-graphics explainer on the treadmill's origin as a prison punishment.",
+    "pinnedComment": "Treadmill or running outside? Pick one.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Treadmill",
+        "title": "Treadmill - Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Penal_treadmill",
+        "title": "Penal treadmill - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

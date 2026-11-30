@@ -1,0 +1,328 @@
+{
+  "ResearchDossier": {
+    "topic": "Play-Doh was invented to clean wallpaper",
+    "summary": "Play-Doh was first manufactured in Cincinnati as a wallpaper cleaner in the 1930s; Noah McVicker of Kutol Products made it at the request of Kroger to clean coal residue from wallpaper. After WWII demand shrank substantially, and vinyl wallpaper made such cleaners unnecessary. Nursery school teacher Kay Zufall, Joe McVicker's sister-in-law, saw children enjoy modelling it and persuaded the McVickers to make it a toy; she and her husband came up with the name Play-Doh. It was marketed as a toy from 1956. More than two billion cans were sold between 1955 and 2005.",
+    "angle": "A cleaning product that became a toy.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Play-Doh was first made in the 1930s as a wallpaper cleaner, by Noah McVicker at Kutol Products, to clean coal residue from wallpaper.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Play-Doh",
+            "title": "Play-Doh - Wikipedia",
+            "quote": "as a wallpaper cleaner in the 1930s"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "After World War II demand for wallpaper cleaning putty shrank substantially, and vinyl wallpaper made it unnecessary.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Play-Doh",
+            "title": "Play-Doh - Wikipedia",
+            "quote": "the demand for wallpaper cleaning putty shrank substantially"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "Nursery school teacher Kay Zufall saw children enjoy modelling it, persuaded the McVickers to sell it as a toy, and with her husband came up with the name Play-Doh.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Play-Doh",
+            "title": "Play-Doh - Wikipedia",
+            "quote": "came up with the name Play-Doh"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "It was sold as a toy from 1956; more than two billion cans were sold between 1955 and 2005.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Play-Doh",
+            "title": "Play-Doh - Wikipedia",
+            "quote": "More than two billion cans of Play-Doh were sold between 1955 and 2005."
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Play-Doh Was Made to Clean Walls",
+    "cta": "Did you ever eat Play-Doh as a kid? Be honest.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "Play-Doh was invented to clean wallpaper.",
+            "emphasis": [
+              "wallpaper."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In the 1930s, Noah McVicker made a putty that wiped coal residue off wallpaper.",
+            "emphasis": [
+              "coal"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "But after World War Two, fewer homes needed it, and washable vinyl wallpaper arrived. Demand shrank.",
+            "emphasis": [
+              "shrank."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "Then a nursery school teacher, Kay Zufall, saw that her kids loved making things with it.",
+            "emphasis": [
+              "loved"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "She convinced the company to sell it as a toy, and helped name it Play-Doh.",
+            "emphasis": [
+              "Play-Doh."
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l6",
+            "text": "It hit the shelves in 1956. More than two billion cans sold in fifty years.",
+            "emphasis": [
+              "billion"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Did you ever eat Play-Doh as a kid? Be honest.",
+            "emphasis": [
+              "honest."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:12788655",
+            "prompt": "a child playing with modelling clay",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.45
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:33419833",
+            "prompt": "vintage patterned wallpaper",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        },
+        "anchor": "clean"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "wallpaper cleaner:",
+          "highlight": "1930s",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "trending-down",
+            "label": "DEMAND SHRANK",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:8535614",
+            "prompt": "a girl modelling clay at a table",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Nursery school"
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:8014324",
+            "prompt": "colourful bars of modelling clay",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "stat",
+          "value": "2 billion",
+          "caption": "cans sold, 1955–2005",
+          "sourceClaimId": "c4"
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "check",
+            "title": "YES",
+            "label": "Guilty"
+          },
+          "right": {
+            "icon": "x",
+            "title": "NO",
+            "label": "Never"
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "honest."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "Play-Doh Was Invented to Clean Wallpaper",
+    "description": "Play-Doh was invented to clean wallpaper.\nIn the 1930s, Noah McVicker made a putty to wipe coal residue off wallpaper. After World War Two demand shrank. Then nursery teacher Kay Zufall saw kids loved making things with it, convinced the company to sell it as a toy, and helped name it Play-Doh. More than two billion cans sold in fifty years.\nSources: Play-Doh - Wikipedia",
+    "hashtags": [
+      "playdoh",
+      "inventions",
+      "toys"
+    ],
+    "keywords": [
+      "play-doh invented to clean wallpaper",
+      "play doh history",
+      "Kay Zufall",
+      "wallpaper cleaner toy",
+      "who invented play-doh"
+    ],
+    "hook": "Play-Doh was invented to clean wallpaper.",
+    "altText": "Motion-graphics explainer on how Play-Doh started as wallpaper cleaner.",
+    "pinnedComment": "Did you ever eat Play-Doh as a kid? Be honest.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Play-Doh",
+        "title": "Play-Doh - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}
