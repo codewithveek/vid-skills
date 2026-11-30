@@ -14,7 +14,7 @@ def video(name, topic, summary, angle, claims, headline, lines, q, qemph, left, 
     out(name, {"ResearchDossier": doss(topic, summary, angle, claims),
                "Script": {"headline": headline, "cta": q, "beats": beats},
                "Storyboard": {"shots": shots + ask_shots(n)},
-               "PublishCopy": copy(title, desc + "\nSources: " + ", ".join(t for _, t in srcs), tags, kw, hook, alt, q, [{"url": u, "title": t} for u, t in srcs]),
+               "PublishCopy": copy(title, desc + "\nSources: " + " ".join(u for u, _ in srcs), tags, kw, hook, alt, q, [{"url": u, "title": t} for u, t in srcs]),
                "Review": REV})
 
 # 1 Kleenex
