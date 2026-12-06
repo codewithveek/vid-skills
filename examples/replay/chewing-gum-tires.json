@@ -1,0 +1,350 @@
+{
+  "ResearchDossier": {
+    "topic": "Chewing gum came from a failed attempt to make tires",
+    "summary": "Chicle was brought from Mexico by former president Antonio López de Santa Anna to New York, where he gave it to Thomas Adams for use as a rubber substitute. Adams first tried to make it into a rubber suitable for tires; when that didn't work, he turned it into chewing gum. It was marketed as Adams New York Chewing Gum in 1871, the year Adams patented the first chewing gum making machine. Black Jack licorice gum followed.",
+    "angle": "A failed rubber that became a habit.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Former Mexican president Antonio López de Santa Anna brought chicle to New York and gave it to Thomas Adams for use as a rubber substitute.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Chewing_gum",
+            "title": "Chewing gum - Wikipedia",
+            "quote": "for use as a rubber substitute"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "Adams first tried to make it into a rubber suitable for making tires; when that didn't work, he turned it into chewing gum.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/American_Chicle_Company",
+            "title": "American Chicle Company - Wikipedia",
+            "quote": "When that didn't work, he turned the chicle into a chewing gum."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "It was marketed as Adams New York Chewing Gum in 1871; that year Adams patented the first chewing gum making machine.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Chewing_gum",
+            "title": "Chewing gum - Wikipedia",
+            "quote": "marketed as Adams New York Chewing Gum in 1871"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/American_Chicle_Company",
+            "title": "American Chicle Company - Wikipedia",
+            "quote": "In 1871, Adams patented the first chewing gum making machine."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "Adams created Black Jack, a licorice-flavoured gum.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Chewing_gum",
+            "title": "Chewing gum - Wikipedia",
+            "quote": "Black Jack (1884), which is flavored with licorice"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Chewing Gum Was Supposed to Be Tires",
+    "cta": "Do you swallow your gum, or always spit it out? Be honest.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "Chewing gum started as a failed attempt to make tires.",
+            "emphasis": [
+              "tires."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "Antonio López de Santa Anna, the former president of Mexico, brought a tree sap called chicle to New York.",
+            "emphasis": [
+              "chicle"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "He gave it to inventor Thomas Adams, as a cheap substitute for rubber.",
+            "emphasis": [
+              "rubber."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l4",
+            "text": "Adams tried to turn it into rubber for tires. It didn't work.",
+            "emphasis": [
+              "didn't"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "So he made something people could chew instead. In 1871 he sold it as Adams New York Chewing Gum, and patented a machine to make it.",
+            "emphasis": [
+              "chew"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l6",
+            "text": "Later came Black Jack, flavoured with licorice.",
+            "emphasis": [
+              "licorice."
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Do you swallow your gum, or always spit it out? Be honest.",
+            "emphasis": [
+              "honest."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:6604416",
+            "prompt": "a woman blowing a pink bubble gum bubble",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.45
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "circle-dot",
+            "label": "MEANT FOR TIRES",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "failed"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "trees",
+            "label": "CHICLE: A TREE SAP",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Thomas Adams:",
+          "highlight": "a rubber substitute?",
+          "cps": 12
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "x",
+            "label": "TIRES: FAILED",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "on sale:",
+          "highlight": "1871",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l5",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:28558343",
+            "prompt": "a woman blowing a bubble gum bubble",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Adams New York Chewing Gum"
+        },
+        "anchor": "patented"
+      },
+      {
+        "id": "sh8",
+        "lineId": "l6",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "candy",
+            "label": "BLACK JACK: LICORICE",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "check",
+            "title": "SWALLOW",
+            "label": ""
+          },
+          "right": {
+            "icon": "x",
+            "title": "SPIT",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "honest."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "Chewing Gum Started as a Failed Attempt at Tires",
+    "description": "Chewing gum started as a failed attempt to make tires.\nFormer Mexican president Antonio López de Santa Anna brought a tree sap called chicle to New York and gave it to Thomas Adams as a cheap substitute for rubber. Adams couldn't make it into tires, so he sold it as chewing gum in 1871, and patented a machine to make it.\nSources: https://en.wikipedia.org/wiki/Chewing_gum https://en.wikipedia.org/wiki/American_Chicle_Company",
+    "hashtags": [
+      "chewinggum",
+      "inventions",
+      "history"
+    ],
+    "keywords": [
+      "chewing gum history",
+      "Thomas Adams chewing gum",
+      "chicle rubber substitute",
+      "Santa Anna chewing gum",
+      "who invented chewing gum"
+    ],
+    "hook": "Chewing gum started as a failed attempt to make tires.",
+    "altText": "Motion-graphics explainer on how chewing gum came from a failed rubber experiment.",
+    "pinnedComment": "Do you swallow your gum, or always spit it out? Be honest.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chewing_gum",
+        "title": "Chewing gum - Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/American_Chicle_Company",
+        "title": "American Chicle Company - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

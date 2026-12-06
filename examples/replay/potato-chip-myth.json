@@ -1,0 +1,345 @@
+{
+  "ResearchDossier": {
+    "topic": "The famous potato chip origin story is a myth",
+    "summary": "A popular story says cook George Crum invented potato chips at Moon's Lake House in Saratoga Springs on August 24, 1853, slicing potatoes extremely thin after a customer complained his fries were too thick; a 1973 ad campaign claimed the customer was Cornelius Vanderbilt. The story is today known to be a myth. The earliest known recipe is in William Kitchiner's The Cook's Oracle, published in 1817 in London. They came to be called Saratoga Chips.",
+    "angle": "A great story with a 36-year problem.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "A popular story says cook George Crum sliced potatoes extremely thin at Moon's Lake House in 1853 after a customer complained the fries were too thick.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Potato_chip",
+            "title": "Potato chip - Wikipedia",
+            "quote": "Frustrated, Crum sliced several potatoes extremely thin"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "A 1973 advertising campaign claimed Crum's customer was Cornelius Vanderbilt.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Potato_chip",
+            "title": "Potato chip - Wikipedia",
+            "quote": "claiming that Crum's customer was Cornelius Vanderbilt"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "The story is today known to be a myth.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Potato_chip",
+            "title": "Potato chip - Wikipedia",
+            "quote": "The story is today known to be a myth."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "The earliest known recipe for potato chips is in William Kitchiner's The Cook's Oracle, published in 1817 in London.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Potato_chip",
+            "title": "Potato chip - Wikipedia",
+            "quote": "published in 1817 in London"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c5",
+        "text": "They came to be called Saratoga Chips.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Potato_chip",
+            "title": "Potato chip - Wikipedia",
+            "quote": "They soon came to be called 'Saratoga Chips'"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "The Potato Chip Story Is a Myth",
+    "cta": "Did you believe the Saratoga story? Be honest.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "The famous story of how potato chips were invented isn't true.",
+            "emphasis": [
+              "isn't"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "It goes like this. In 1853, at a restaurant in Saratoga Springs, a customer sent his fries back. Too thick.",
+            "emphasis": [
+              "thick."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "So the cook, George Crum, sliced the potatoes paper-thin, to make a point. And the customer loved them.",
+            "emphasis": [
+              "loved"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l4",
+            "text": "An ad campaign in 1973 even claimed the customer was the tycoon Cornelius Vanderbilt.",
+            "emphasis": [
+              "Vanderbilt."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "The problem? A recipe for fried potato shavings was printed in London in 1817.",
+            "emphasis": [
+              "1817."
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l6",
+            "text": "Thirty-six years earlier. The Saratoga story is now considered a myth.",
+            "emphasis": [
+              "myth."
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Did you believe the Saratoga story? Be honest.",
+            "emphasis": [
+              "honest."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:36673642",
+            "prompt": "a bowl of potato chips",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Saratoga Springs,",
+          "highlight": "1853",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "undo-2",
+            "label": "SENT BACK: TOO THICK",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "sent"
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:9069287",
+            "prompt": "a woman eating potato chips from a bowl",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Paper-thin"
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "typewriter",
+          "lead": "1973 ad:",
+          "highlight": "Cornelius Vanderbilt",
+          "cps": 12
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "book-open",
+            "label": "RECIPE IN PRINT, LONDON",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh6b",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "The Cook's Oracle:",
+          "highlight": "1817",
+          "cps": 10
+        },
+        "anchor": "London"
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "stat",
+          "value": "36 yrs",
+          "caption": "before the 'invention'",
+          "sourceClaimId": "c4"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "check",
+            "title": "YES",
+            "label": "Believed it"
+          },
+          "right": {
+            "icon": "x",
+            "title": "NO",
+            "label": "Never"
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "honest."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "The Famous Potato Chip Origin Story Is a Myth",
+    "description": "The famous story of how potato chips were invented isn't true.\nThe legend says that in 1853, cook George Crum sliced potatoes paper-thin to annoy a customer who sent back his fries, and a 1973 ad even claimed the customer was Cornelius Vanderbilt. But a recipe for fried potato shavings was printed in London in 1817, 36 years earlier.\nSources: https://en.wikipedia.org/wiki/Potato_chip",
+    "hashtags": [
+      "potatochips",
+      "foodhistory",
+      "mythbusting"
+    ],
+    "keywords": [
+      "potato chip origin myth",
+      "George Crum potato chips",
+      "who invented potato chips",
+      "Saratoga chips",
+      "Cook's Oracle 1817"
+    ],
+    "hook": "The famous story of how potato chips were invented isn't true.",
+    "altText": "Motion-graphics explainer on the potato chip origin myth.",
+    "pinnedComment": "Did you believe the Saratoga story? Be honest.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Potato_chip",
+        "title": "Potato chip - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

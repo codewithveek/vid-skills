@@ -1,0 +1,354 @@
+{
+  "ResearchDossier": {
+    "topic": "The monk credited with champagne tried to stop the bubbles",
+    "summary": "Dom Pérignon (1638-1715), a Benedictine monk and cellarer at the Abbey of Hautvillers from 1668, is erroneously credited with inventing sparkling champagne. Refermentation was a problem that could make bottles explode; he tried to avoid it. Bubbles were considered a fault, and the pressure led sparkling wine to be called the devil's wine. The quote 'Come quickly, I am tasting the stars!' first appears to have been in a late-19th-century print advertisement. Christopher Merret documented adding sugar to create a second fermentation in a 1662 paper to the Royal Society, six years before Pérignon arrived at Hautvillers.",
+    "angle": "The man on the label fought the bubbles.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Popular tales frequently, but erroneously, credit Dom Pérignon with the invention of sparkling champagne.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Dom_P%C3%A9rignon_(monk)",
+            "title": "Dom Pérignon (monk) - Wikipedia",
+            "quote": "Popular tales frequently, but erroneously, credit him with the invention of sparkling champagne."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "Refermentation could make bottles explode, and Dom Pérignon tried to avoid it.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Dom_P%C3%A9rignon_(monk)",
+            "title": "Dom Pérignon (monk) - Wikipedia",
+            "quote": "Dom Pérignon thus tried to avoid refermentation."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "Bubbles were then considered a fault; exploding bottles led it to be called the devil's wine.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Champagne",
+            "title": "Champagne - Wikipedia",
+            "quote": "At the time, bubbles were considered a fault."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "The quote 'Come quickly, I am tasting the stars!' first appears to have been in a late-19th-century print advertisement.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Dom_P%C3%A9rignon_(monk)",
+            "title": "Dom Pérignon (monk) - Wikipedia",
+            "quote": "appears to have been in a print advertisement in the late 19th century"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c5",
+        "text": "Christopher Merret documented adding sugar to wine for a second fermentation in a 1662 paper to the Royal Society, six years before Dom Pérignon arrived at Hautvillers.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Champagne",
+            "title": "Champagne - Wikipedia",
+            "quote": "six years before Dom Pérignon set foot in the Abbey of Hautvillers"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "He Tried to Get Rid of the Bubbles",
+    "cta": "Champagne at New Year's: yes or overrated?",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "The monk famous for inventing champagne actually tried to get rid of the bubbles.",
+            "emphasis": [
+              "rid"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "Dom Pérignon was the cellar master at a French abbey from 1668.",
+            "emphasis": [
+              "abbey"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "Back then, bubbles were a fault. They could make bottles explode. People called it the devil's wine.",
+            "emphasis": [
+              "devil's"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "So Dom Pérignon worked to stop the wine from fermenting again in the bottle.",
+            "emphasis": [
+              "stop"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "His famous line, Come quickly, I am tasting the stars? It seems to come from an advert, two hundred years later.",
+            "emphasis": [
+              "advert,"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l6",
+            "text": "And the recipe for adding bubbles on purpose? An Englishman, Christopher Merret, wrote it up in 1662.",
+            "emphasis": [
+              "Englishman,"
+            ],
+            "claimIds": [
+              "c5"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Champagne at New Year's: yes or overrated?",
+            "emphasis": [
+              "overrated?"
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:7615249",
+            "prompt": "a champagne bottle popping with spray",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "ban",
+            "label": "NO BUBBLES, PLEASE",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "tried"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Hautvillers Abbey,",
+          "highlight": "1668",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:19714324",
+            "prompt": "rows of wine bottles in a cellar",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Bubbles were a fault"
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l3",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "bomb",
+            "label": "EXPLODING BOTTLES",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "explode."
+      },
+      {
+        "id": "sh6",
+        "lineId": "l4",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:38598629",
+            "prompt": "a champagne bottle overflowing",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "\"I am tasting the stars\":",
+          "highlight": "an advert",
+          "cps": 12
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "l6",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Christopher Merret,",
+          "highlight": "1662",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "wine",
+            "title": "YES",
+            "label": ""
+          },
+          "right": {
+            "icon": "x",
+            "title": "OVERRATED",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "overrated?"
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "The Monk Credited With Champagne Tried to Stop the Bubbles",
+    "description": "The monk famous for inventing champagne actually tried to get rid of the bubbles.\nWhen Dom Pérignon ran the cellar at Hautvillers Abbey from 1668, bubbles were a fault that could make bottles explode, and he worked to stop the wine fermenting again. His famous \"tasting the stars\" line seems to come from a 19th-century advert. An Englishman, Christopher Merret, described adding bubbles on purpose in 1662.\nSources: https://en.wikipedia.org/wiki/Dom_P%C3%A9rignon_(monk) https://en.wikipedia.org/wiki/Champagne",
+    "hashtags": [
+      "champagne",
+      "wine",
+      "mythbusting"
+    ],
+    "keywords": [
+      "did Dom Perignon invent champagne",
+      "Dom Perignon bubbles",
+      "tasting the stars quote",
+      "Christopher Merret 1662",
+      "champagne history"
+    ],
+    "hook": "The monk famous for inventing champagne actually tried to get rid of the bubbles.",
+    "altText": "Motion-graphics explainer on Dom Pérignon and the real history of champagne bubbles.",
+    "pinnedComment": "Champagne at New Year's: yes or overrated?",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Dom_P%C3%A9rignon_(monk)",
+        "title": "Dom Pérignon (monk) - Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Champagne",
+        "title": "Champagne - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

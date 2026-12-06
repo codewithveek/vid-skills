@@ -1,0 +1,356 @@
+{
+  "ResearchDossier": {
+    "topic": "Velcro was copied from burrs on a dog",
+    "summary": "In 1941 Swiss engineer George de Mestral returned from a hunting trip with his dog in the Alps and examined under a microscope the burdock burrs stuck to his clothes and his dog's fur. He submitted a patent in Switzerland in 1951, granted in 1955. The name is a portmanteau of the French velours (velvet) and crochet (hook). NASA is popularly and incorrectly credited with inventing it, though it was used on all Apollo missions.",
+    "angle": "Nature's hooks, copied.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In 1941, Swiss engineer George de Mestral returned from a hunting trip with his dog in the Alps.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Velcro",
+            "title": "Velcro - Wikipedia",
+            "quote": "a hunting trip with his dog in the Alps"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "He examined under a microscope the burdock burrs that stuck to his clothes and his dog's fur.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Velcro",
+            "title": "Velcro - Wikipedia",
+            "quote": "examined them under a microscope"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "He submitted a Swiss patent in 1951, granted in 1955.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Velcro",
+            "title": "Velcro - Wikipedia",
+            "quote": "which was granted in 1955"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "Velcro combines the French velours (velvet) and crochet (hook).",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Velcro",
+            "title": "Velcro - Wikipedia",
+            "quote": "a portmanteau of two French words"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c5",
+        "text": "NASA is popularly and incorrectly credited with its invention, though Velcro was used on all Apollo missions.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Velcro",
+            "title": "Velcro - Wikipedia",
+            "quote": "popularly – and incorrectly – credited with its invention"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Velcro Came From a Dog's Fur",
+    "cta": "Velcro shoes or laces? Pick one.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "Velcro was copied from the burrs stuck in a dog's fur.",
+            "emphasis": [
+              "dog's"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In 1941, Swiss engineer George de Mestral came home from a hunting trip in the Alps with his dog.",
+            "emphasis": [
+              "dog."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "His clothes and his dog's fur were covered in burrs.",
+            "emphasis": [
+              "burrs."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l4",
+            "text": "So he put one under a microscope. Tiny hooks, catching on tiny loops.",
+            "emphasis": [
+              "hooks,"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "He patented his version, and named it from two French words. Velours, velvet. Crochet, hook.",
+            "emphasis": [
+              "Crochet,"
+            ],
+            "claimIds": [
+              "c3",
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l6",
+            "text": "People often think NASA invented it. It didn't. It just took it to the Moon.",
+            "emphasis": [
+              "Moon."
+            ],
+            "claimIds": [
+              "c5"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Velcro shoes or laces? Pick one.",
+            "emphasis": [
+              "one."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:8989596",
+            "prompt": "fastening a velcro strap",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:35386339",
+            "prompt": "a burdock burr up close",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        },
+        "anchor": "burrs"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "the Alps,",
+          "highlight": "1941",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l2",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:8958989",
+            "prompt": "dogs on a mountain trail",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "A hunting trip in the Alps"
+        },
+        "anchor": "hunting"
+      },
+      {
+        "id": "sh5",
+        "lineId": "l3",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:36405931",
+            "prompt": "a gloved hand holding dry burrs",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l4",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "microscope",
+            "label": "HOOKS AND LOOPS",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "velours + crochet =",
+          "highlight": "Velcro",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "l6",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "rocket",
+            "label": "NOT INVENTED BY NASA",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "footprints",
+            "title": "VELCRO",
+            "label": ""
+          },
+          "right": {
+            "icon": "link",
+            "title": "LACES",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "one."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "Velcro Was Copied From Burrs in a Dog's Fur",
+    "description": "Velcro was copied from the burrs stuck in a dog's fur.\nIn 1941, Swiss engineer George de Mestral came home from a hunting trip in the Alps covered in burrs, and put one under a microscope: tiny hooks catching on loops. He patented it and named it from the French velours (velvet) and crochet (hook). NASA didn't invent it; it just took it to the Moon.\nSources: https://en.wikipedia.org/wiki/Velcro",
+    "hashtags": [
+      "velcro",
+      "inventions",
+      "biomimicry"
+    ],
+    "keywords": [
+      "velcro invented from burrs",
+      "George de Mestral",
+      "who invented velcro",
+      "velcro name meaning",
+      "did NASA invent velcro"
+    ],
+    "hook": "Velcro was copied from the burrs stuck in a dog's fur.",
+    "altText": "Motion-graphics explainer on how burrs on a dog inspired Velcro.",
+    "pinnedComment": "Velcro shoes or laces? Pick one.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Velcro",
+        "title": "Velcro - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

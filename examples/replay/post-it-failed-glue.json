@@ -1,0 +1,363 @@
+{
+  "ResearchDossier": {
+    "topic": "Post-it Notes came from a failed super glue",
+    "summary": "In 1968 3M scientist Spencer Silver attempted to develop a super-strong adhesive and instead accidentally created a low-tack, reusable, pressure-sensitive adhesive. In 1974 colleague Arthur Fry thought of using it to anchor his bookmark in his hymn book. 3M test-marketed it as Press 'n Peel in four cities in 1977 with disappointing results; Post-its launched across the US in 1980. The canary yellow colour was chosen by chance, from scrap paper in the lab next door.",
+    "angle": "A glue that failed at its job.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In 1968, 3M scientist Spencer Silver tried to make a super-strong adhesive and accidentally made a low-tack, reusable one.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Post-it_note",
+            "title": "Post-it note - Wikipedia",
+            "quote": "attempted to develop a super-strong adhesive"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "In 1974, colleague Arthur Fry used the adhesive to anchor his bookmark in his hymn book.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Post-it_note",
+            "title": "Post-it note - Wikipedia",
+            "quote": "to anchor his bookmark in his hymn book"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "3M test-marketed it as Press 'n Peel in 1977, with disappointing results; Post-its launched across the US in 1980.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Post-it_note",
+            "title": "Post-it note - Wikipedia",
+            "quote": "results were disappointing"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "The canary yellow colour was chosen by chance, from scrap paper at the lab next door.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Post-it_note",
+            "title": "Post-it note - Wikipedia",
+            "quote": "was chosen by chance, from the color of the scrap paper"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Post-its Came From a Failed Glue",
+    "cta": "Yellow Post-its or colored ones? Pick a side.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "Post-it Notes started as a glue that failed.",
+            "emphasis": [
+              "failed."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In 1968, 3M scientist Spencer Silver tried to make a super-strong adhesive.",
+            "emphasis": [
+              "super-strong"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "Instead, he made one that barely stuck. And could be peeled off and stuck again.",
+            "emphasis": [
+              "again."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "Six years later, his colleague Art Fry had a problem. His bookmark kept falling out of his hymn book.",
+            "emphasis": [
+              "bookmark"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l5",
+            "text": "So he used the weak glue to make a bookmark that stayed put.",
+            "emphasis": [
+              "stayed"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l6",
+            "text": "The first test launch, as Press 'n Peel, flopped. In 1980, renamed Post-it, it went nationwide.",
+            "emphasis": [
+              "Post-it,"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l7",
+            "text": "And the yellow? That was the scrap paper the lab next door had lying around.",
+            "emphasis": [
+              "scrap"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Yellow Post-its or colored ones? Pick a side.",
+            "emphasis": [
+              "side."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:8004028",
+            "prompt": "a hand placing sticky notes on a wall",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "3M,",
+          "highlight": "1968",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "flask-conical",
+            "label": "GOAL: SUPER-STRONG GLUE",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        },
+        "anchor": "super-strong"
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "x",
+            "label": "RESULT: BARELY STICKS",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Art Fry,",
+          "highlight": "1974",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l4",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "bookmark",
+            "label": "A BOOKMARK THAT FALLS OUT",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        },
+        "anchor": "bookmark"
+      },
+      {
+        "id": "sh7",
+        "lineId": "l5",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:6991379",
+            "prompt": "a stack of sticky notes",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "l6",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Press 'n Peel →",
+          "highlight": "Post-it",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "l7",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:6991842",
+            "prompt": "sticky notes covering a laptop",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Yellow by accident"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "sticky-note",
+            "title": "YELLOW",
+            "label": ""
+          },
+          "right": {
+            "icon": "palette",
+            "title": "COLORS",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh11",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "side."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "Post-it Notes Came From a Glue That Failed",
+    "description": "Post-it Notes started as a glue that failed.\nIn 1968, 3M scientist Spencer Silver tried to make a super-strong adhesive and made one that barely stuck. In 1974, colleague Art Fry used it for a bookmark that stayed in his hymn book. After a flop as Press 'n Peel, Post-its launched nationwide in 1980. The yellow came from scrap paper next door.\nSources: https://en.wikipedia.org/wiki/Post-it_note",
+    "hashtags": [
+      "postit",
+      "inventions",
+      "office"
+    ],
+    "keywords": [
+      "post-it notes invented by accident",
+      "Spencer Silver adhesive",
+      "Art Fry bookmark",
+      "why are post-it notes yellow",
+      "Press n Peel"
+    ],
+    "hook": "Post-it Notes started as a glue that failed.",
+    "altText": "Motion-graphics explainer on how Post-it Notes came from a failed adhesive.",
+    "pinnedComment": "Yellow Post-its or colored ones? Pick a side.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Post-it_note",
+        "title": "Post-it note - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

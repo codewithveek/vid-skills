@@ -1,0 +1,356 @@
+{
+  "ResearchDossier": {
+    "topic": "Fortune cookies are probably Japanese, not Chinese",
+    "summary": "Fortune cookies most likely originated from cookies made by Japanese immigrants to the United States; the exact origin is unclear. A Japanese cookie called tsujiura senbei had a fortune slip wedged into its bend. Makoto Hagiwara of San Francisco's Japanese Tea Garden is reported to have served them first in the US in the early 1900s; David Jung of Los Angeles claimed to have invented them in 1918. One theory is that Japanese American internment in WWII gave Chinese manufacturers the opportunity to take them over. In 1983 San Francisco's Court of Historical Review ruled in favour of San Francisco. In 1992 Wonton Food tried to expand into China but gave up after fortune cookies were considered 'too American'.",
+    "angle": "A Chinese-restaurant classic with a Japanese past.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Fortune cookies most likely originated from cookies made by Japanese immigrants to the United States; the exact origin is unclear.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+            "title": "Fortune cookie - Wikipedia",
+            "quote": "They most likely originated from cookies made by Japanese immigrants"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "A Japanese cookie called tsujiura senbei had the fortune slip wedged into the bend of the cookie.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+            "title": "Fortune cookie - Wikipedia",
+            "quote": "This kind of cookie is called tsujiura senbei"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "Makoto Hagiwara of San Francisco's Japanese Tea Garden is reported to have been the first in the US to serve them; David Jung of Los Angeles claimed he invented them in 1918.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+            "title": "Fortune cookie - Wikipedia",
+            "quote": "made a competing claim that he invented the cookie in 1918"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "One theory is that Japanese American internment during WWII gave Chinese manufacturers the opportunity to take over.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+            "title": "Fortune cookie - Wikipedia",
+            "quote": "This gave an opportunity for Chinese manufacturers"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "c5",
+        "text": "In 1983, San Francisco's Court of Historical Review ruled in favour of San Francisco.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+            "title": "Fortune cookie - Wikipedia",
+            "quote": "Court of Historical Review attempted to settle the dispute in 1983"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c6",
+        "text": "In 1992 Wonton Food tried to expand into China but gave up after fortune cookies were considered 'too American'.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+            "title": "Fortune cookie - Wikipedia",
+            "quote": "too American"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Fortune Cookies Are Probably Japanese",
+    "cta": "Do you actually eat the cookie, or just read the fortune?",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "Fortune cookies probably aren't Chinese. They're most likely Japanese.",
+            "emphasis": [
+              "Japanese."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In Japan, there's an old cookie called tsujiura senbei, with a paper fortune tucked into its fold.",
+            "emphasis": [
+              "fortune"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "In America, the first to serve them was reportedly Makoto Hagiwara, at San Francisco's Japanese Tea Garden.",
+            "emphasis": [
+              "Hagiwara,"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l4",
+            "text": "One theory: during World War Two, Japanese Americans were sent to internment camps, and Chinese bakeries took over.",
+            "emphasis": [
+              "Chinese"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "In 1983, a San Francisco court even held a hearing on who invented them. San Francisco won.",
+            "emphasis": [
+              "won."
+            ],
+            "claimIds": [
+              "c5"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l6",
+            "text": "And when a company tried selling them in China, it gave up. They were too American.",
+            "emphasis": [
+              "American."
+            ],
+            "claimIds": [
+              "c6"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Do you actually eat the cookie, or just read the fortune?",
+            "emphasis": [
+              "fortune?"
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:12585772",
+            "prompt": "a fortune cookie with a paper message",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "x",
+            "title": "CHINESE?",
+            "label": "Probably not"
+          },
+          "right": {
+            "icon": "check",
+            "title": "JAPANESE",
+            "label": "Most likely"
+          },
+          "winner": "right"
+        },
+        "anchor": "Japanese."
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Japan:",
+          "highlight": "tsujiura senbei",
+          "cps": 12
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:11463220",
+            "prompt": "a single fortune cookie",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "San Francisco's Japanese Tea Garden"
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "factory",
+            "label": "CHINESE BAKERIES TOOK OVER",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "San Francisco hearing:",
+          "highlight": "1983",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:6691850",
+            "prompt": "hands opening a fortune cookie",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "\"Too American\""
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "cookie",
+            "title": "EAT IT",
+            "label": ""
+          },
+          "right": {
+            "icon": "scroll-text",
+            "title": "JUST READ",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "fortune?"
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "Fortune Cookies Are Probably Japanese, Not Chinese",
+    "description": "Fortune cookies probably aren't Chinese. They're most likely Japanese.\nJapan has an old cookie called tsujiura senbei, with a paper fortune tucked into its fold, and Makoto Hagiwara of San Francisco's Japanese Tea Garden was reportedly the first to serve them in America. One theory says Chinese bakeries took over during World War Two. When a company tried selling them in China, they were \"too American\".\nSources: https://en.wikipedia.org/wiki/Fortune_cookie",
+    "hashtags": [
+      "fortunecookie",
+      "foodhistory",
+      "mythbusting"
+    ],
+    "keywords": [
+      "fortune cookies Japanese origin",
+      "are fortune cookies Chinese",
+      "tsujiura senbei",
+      "Makoto Hagiwara",
+      "fortune cookie history"
+    ],
+    "hook": "Fortune cookies probably aren't Chinese. They're most likely Japanese.",
+    "altText": "Motion-graphics explainer on the likely Japanese origin of fortune cookies.",
+    "pinnedComment": "Do you actually eat the cookie, or just read the fortune?",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+        "title": "Fortune cookie - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

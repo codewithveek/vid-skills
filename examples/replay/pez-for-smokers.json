@@ -1,0 +1,320 @@
+{
+  "ResearchDossier": {
+    "topic": "Pez was sold to adults as an alternative to smoking",
+    "summary": "PEZ was first marketed as a compressed peppermint sweet in Vienna in 1927 by Eduard Haas III. The name abbreviates the German PfeffErminZ (peppermint). The first dispensers, introduced at the 1949 Vienna Trade Fair and shaped like a cigarette lighter, dispensed an adult breath mint marketed as an alternative to tobacco. In 1952 Haas brought it to the US, and in 1955 the company put heads on the dispensers and marketed them to children.",
+    "angle": "A grown-up's mint turned kid's toy.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "PEZ was first marketed as a compressed peppermint sweet in Vienna in 1927 by Eduard Haas III.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Pez",
+            "title": "Pez - Wikipedia",
+            "quote": "first marketed as a compressed peppermint sweet in Vienna, Austria, in 1927"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "The name is an abbreviation of PfeffErminZ, German for peppermint.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Pez",
+            "title": "Pez - Wikipedia",
+            "quote": "PfeffErminZ"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "The first dispensers, shaped like a cigarette lighter, dispensed an adult breath mint marketed as an alternative to tobacco; the first dispenser was introduced in 1949.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Pez",
+            "title": "Pez - Wikipedia",
+            "quote": "marketed as an alternative to tobacco"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "In 1952 Haas introduced it to the United States; in 1955 the company put heads on the dispensers and marketed them for children.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Pez",
+            "title": "Pez - Wikipedia",
+            "quote": "placed heads on the dispensers and marketed them for children"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "Pez Was Made for Smokers",
+    "cta": "Did you ever have a Pez dispenser? Yes or no.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "Pez wasn't made for kids. It was sold to adults as an alternative to smoking.",
+            "emphasis": [
+              "smoking."
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In 1927, in Vienna, Eduard Haas created a pressed peppermint candy.",
+            "emphasis": [
+              "peppermint"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "The name? Take the German word for peppermint, Pfefferminz. First letter, middle letter, last letter. P, E, Z.",
+            "emphasis": [
+              "P,"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "In 1949 came the dispenser. It was shaped like a cigarette lighter, and sold as a breath mint instead of tobacco.",
+            "emphasis": [
+              "lighter,"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "Then Pez came to America in 1952.",
+            "emphasis": [
+              "America"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l6",
+            "text": "And in 1955, the company stuck cartoon heads on the dispensers, and sold them to children.",
+            "emphasis": [
+              "children."
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Did you ever have a Pez dispenser? Yes or no.",
+            "emphasis": [
+              "no."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:4016656",
+            "prompt": "striped peppermint candies on a pink plate",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "cigarette-off",
+            "label": "INSTEAD OF SMOKING",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "sold"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Vienna,",
+          "highlight": "1927",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "typewriter",
+          "lead": "PfeffErminZ →",
+          "highlight": "PEZ",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "flame",
+            "label": "SHAPED LIKE A LIGHTER",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "America:",
+          "highlight": "1952",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "smile",
+            "label": "CARTOON HEADS, 1955",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "check",
+            "title": "YES",
+            "label": ""
+          },
+          "right": {
+            "icon": "x",
+            "title": "NO",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "no."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "Pez Was Sold to Adults as an Alternative to Smoking",
+    "description": "Pez wasn't made for kids. It was sold to adults as an alternative to smoking.\nEduard Haas created the pressed peppermint in Vienna in 1927, naming it from the German Pfefferminz: P, E, Z. The first dispenser, in 1949, was shaped like a cigarette lighter and sold as a breath mint instead of tobacco. In 1955 came the cartoon heads, for children.\nSources: https://en.wikipedia.org/wiki/Pez",
+    "hashtags": [
+      "pez",
+      "candy",
+      "history"
+    ],
+    "keywords": [
+      "pez history",
+      "pez alternative to smoking",
+      "pez name meaning",
+      "Eduard Haas pez",
+      "pez dispenser history"
+    ],
+    "hook": "Pez wasn't made for kids. It was sold to adults as an alternative to smoking.",
+    "altText": "Motion-graphics explainer on Pez's origin as an adult peppermint.",
+    "pinnedComment": "Did you ever have a Pez dispenser? Yes or no.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pez",
+        "title": "Pez - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

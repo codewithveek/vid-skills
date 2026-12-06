@@ -1,0 +1,329 @@
+{
+  "ResearchDossier": {
+    "topic": "An 11-year-old invented the popsicle by accident",
+    "summary": "In 1905 in Oakland, California, 11-year-old Frank Epperson mixed powdered soda flavouring with water, accidentally left it on the back porch overnight with a stirring stick in it, and it froze. In 1922 he introduced it at a fireman's ball; by 1924 he had a patent for the 'Epsicle ice pop'. He renamed it Popsicle, supposedly at the insistence of his children.",
+    "angle": "A forgotten drink on a cold porch.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In 1905 in Oakland, 11-year-old Frank Epperson left a mix of powdered soda flavouring and water on the back porch overnight with a stirring stick in it, and it froze.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Popsicle_(brand)",
+            "title": "Popsicle (brand) - Wikipedia",
+            "quote": "accidentally left it on the back porch overnight, with a stirring stick still in it"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "In 1922 he introduced the creation at a fireman's ball.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Popsicle_(brand)",
+            "title": "Popsicle (brand) - Wikipedia",
+            "quote": "In 1922, he introduced the creation at a fireman's ball."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "By 1924 he had a patent for his frozen confection, which he called the Epsicle ice pop.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Popsicle_(brand)",
+            "title": "Popsicle (brand) - Wikipedia",
+            "quote": "which he called 'the Epsicle ice pop'"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "He renamed it Popsicle, supposedly at the insistence of his children.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Popsicle_(brand)",
+            "title": "Popsicle (brand) - Wikipedia",
+            "quote": "supposedly at the insistence of his children"
+          }
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "An 11-Year-Old Invented the Popsicle",
+    "cta": "Epsicle or Popsicle? Which name is better?",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "The popsicle was invented by an eleven-year-old. By accident.",
+            "emphasis": [
+              "accident."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "In 1905, in Oakland, California, Frank Epperson mixed soda powder with water, with a stirring stick in the cup.",
+            "emphasis": [
+              "stick"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "Then he left it on the back porch. Overnight. And it froze solid, stick and all.",
+            "emphasis": [
+              "froze"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "He didn't sell it for years. In 1922, he finally showed it off at a fireman's ball.",
+            "emphasis": [
+              "1922,"
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "By 1924, he had a patent. And a terrible name: the Epsicle.",
+            "emphasis": [
+              "Epsicle."
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l6",
+            "text": "His kids supposedly talked him into a better one. Pop's sicle. Popsicle.",
+            "emphasis": [
+              "Popsicle."
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Epsicle or Popsicle? Which name is better?",
+            "emphasis": [
+              "better?"
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:8850800",
+            "prompt": "red, white and blue ice pops",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "stat",
+          "value": "11",
+          "caption": "years old, the inventor",
+          "sourceClaimId": "c1"
+        },
+        "anchor": "eleven-year-old."
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Oakland,",
+          "highlight": "1905",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "thermometer-snowflake",
+            "label": "LEFT OUT OVERNIGHT",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l3",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:39798505",
+            "prompt": "pink ice pops on a wooden board",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Frozen, stick and all"
+        },
+        "anchor": "froze"
+      },
+      {
+        "id": "sh6",
+        "lineId": "l4",
+        "scene": {
+          "type": "typewriter",
+          "lead": "first shown:",
+          "highlight": "1922",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "patented as:",
+          "highlight": "Epsicle",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh8",
+        "lineId": "l6",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Pop's sicle →",
+          "highlight": "Popsicle",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "snowflake",
+            "title": "EPSICLE",
+            "label": ""
+          },
+          "right": {
+            "icon": "snowflake",
+            "title": "POPSICLE",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "better?"
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "An 11-Year-Old Invented the Popsicle by Accident",
+    "description": "The popsicle was invented by an eleven-year-old, by accident.\nIn 1905 in Oakland, Frank Epperson left a cup of soda powder and water on the porch overnight, stirring stick and all, and it froze. He showed it off in 1922 and patented it by 1924 as the \"Epsicle\". His kids supposedly talked him into Popsicle.\nSources: https://en.wikipedia.org/wiki/Popsicle_(brand)",
+    "hashtags": [
+      "popsicle",
+      "inventions",
+      "history"
+    ],
+    "keywords": [
+      "popsicle invented by accident",
+      "Frank Epperson popsicle",
+      "who invented the popsicle",
+      "Epsicle",
+      "popsicle history"
+    ],
+    "hook": "The popsicle was invented by an eleven-year-old, by accident.",
+    "altText": "Motion-graphics explainer on how an 11-year-old invented the popsicle.",
+    "pinnedComment": "Epsicle or Popsicle? Which name is better?",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Popsicle_(brand)",
+        "title": "Popsicle (brand) - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

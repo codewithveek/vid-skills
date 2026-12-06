@@ -1,0 +1,326 @@
+{
+  "ResearchDossier": {
+    "topic": "The tea bag wasn't invented by accident",
+    "summary": "A popular legend says New York tea importer Thomas Sullivan shipped tea in silk bags around 1908 and customers brewed them whole by mistake. Sullivan did successfully market silk tea bags in about 1908. But Roberta Lawson and Mary McLaren of Milwaukee had filed a patent for a 'Tea Leaf Holder' in 1901, granted in 1903 (US patent 723287).",
+    "angle": "Two women from Milwaukee beat the legend by seven years.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "A popular legend says customers of New York tea importer Thomas Sullivan brewed his silk tea bags whole by mistake.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Tea_bag",
+            "title": "Tea bag - Wikipedia",
+            "quote": "A popular legend"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "Tea bags were successfully marketed in about 1908 by Thomas Sullivan, a tea and coffee importer from New York.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Tea_bag",
+            "title": "Tea bag - Wikipedia",
+            "quote": "successfully marketed in about 1908 by Thomas Sullivan"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "Roberta Lawson and Mary McLaren of Milwaukee were granted US patent 723287 for a Tea Leaf Holder, which they filed in 1901.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Tea_bag",
+            "title": "Tea bag - Wikipedia",
+            "quote": "Roberta Lawson and Mary McLaren, of Milwaukee, Wisconsin"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "The Tea Bag Wasn't an Accident",
+    "cta": "Tea bags or loose leaf? Pick a side.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "You've probably heard the tea bag was invented by accident. It wasn't.",
+            "emphasis": [
+              "wasn't."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "The legend says that around 1908, a New York tea merchant, Thomas Sullivan, sent out tea in little silk bags.",
+            "emphasis": [
+              "silk"
+            ],
+            "claimIds": [
+              "c1",
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "His customers didn't open them. They dunked the whole bag in the water. And the tea bag was born.",
+            "emphasis": [
+              "whole"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "Sullivan really did sell silk tea bags. But he wasn't first.",
+            "emphasis": [
+              "first."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "In 1901, two women from Milwaukee, Roberta Lawson and Mary McLaren, filed a patent for a tea leaf holder.",
+            "emphasis": [
+              "patent"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l6",
+            "text": "Seven years before the accident that supposedly started it all.",
+            "emphasis": [
+              "Seven"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Tea bags or loose leaf? Pick a side.",
+            "emphasis": [
+              "side."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:34938953",
+            "prompt": "a tea bag brewing in a glass cup",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "x",
+            "label": "NOT AN ACCIDENT",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "invented"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "typewriter",
+          "lead": "New York, around",
+          "highlight": "1908",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:34956431",
+            "prompt": "a tea bag in a glass of red tea",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Dunked by mistake?"
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "badge-check",
+            "label": "REAL, BUT NOT FIRST",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "typewriter",
+          "lead": "Milwaukee patent:",
+          "highlight": "1901",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh6b",
+        "lineId": "l5",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "file-text",
+            "label": "A TEA LEAF HOLDER",
+            "color": "#20FFF6",
+            "glow": "yes"
+          }
+        },
+        "anchor": "filed"
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "stat",
+          "value": "7 yrs",
+          "caption": "before the legend",
+          "sourceClaimId": "c3"
+        }
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "coffee",
+            "title": "TEA BAGS",
+            "label": ""
+          },
+          "right": {
+            "icon": "leaf",
+            "title": "LOOSE LEAF",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "side."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "The Tea Bag Wasn't Invented by Accident",
+    "description": "You've probably heard the tea bag was invented by accident. It wasn't.\nThe legend says New York merchant Thomas Sullivan sent out tea in silk bags around 1908, and customers dunked them whole. Sullivan did sell silk tea bags, but in 1901 two women from Milwaukee, Roberta Lawson and Mary McLaren, had already filed a patent for a tea leaf holder.\nSources: https://en.wikipedia.org/wiki/Tea_bag",
+    "hashtags": [
+      "teabag",
+      "tea",
+      "mythbusting"
+    ],
+    "keywords": [
+      "tea bag invented by accident",
+      "who invented the tea bag",
+      "Thomas Sullivan tea bag",
+      "Roberta Lawson Mary McLaren",
+      "tea bag patent 1901"
+    ],
+    "hook": "You've probably heard the tea bag was invented by accident. It wasn't.",
+    "altText": "Motion-graphics explainer on the real origin of the tea bag.",
+    "pinnedComment": "Tea bags or loose leaf? Pick a side.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tea_bag",
+        "title": "Tea bag - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}

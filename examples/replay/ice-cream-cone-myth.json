@@ -1,0 +1,335 @@
+{
+  "ResearchDossier": {
+    "topic": "The ice cream cone wasn't invented at the 1904 World's Fair",
+    "summary": "A popular story says that at the 1904 St. Louis World's Fair an ice cream vendor ran out of paper cups and Ernest Hamwi curled a waffle cookie into a cone; this is much disputed and others, such as the Doumar family, also claim credit. Edible cones were mentioned in French cookbooks as early as 1825; the earliest certain evidence is Mrs A. B. Marshall's Book of Cookery (1888), with a 'Cornet with Cream' recipe. Italo Marchiony of New York received a patent for a cone mould in December 1903.",
+    "angle": "The fair made it famous. It didn't make it.",
+    "claims": [
+      {
+        "id": "c1",
+        "text": "A popular story says at the 1904 World's Fair an ice cream vendor ran out of paper cups and Ernest Hamwi curled a waffle cookie into a receptacle; it is much disputed.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Ice_cream_cone",
+            "title": "Ice cream cone - Wikipedia",
+            "quote": "an ice cream vendor ran out of paper cups"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c2",
+        "text": "Edible cones were mentioned in French cooking books as early as 1825.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Ice_cream_cone",
+            "title": "Ice cream cone - Wikipedia",
+            "quote": "edible cones were mentioned in French cooking books as early as 1825"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c3",
+        "text": "The earliest certain evidence of ice cream cones comes from Mrs A. B. Marshall's Book of Cookery (1888).",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Ice_cream_cone",
+            "title": "Ice cream cone - Wikipedia",
+            "quote": "The earliest certain evidence of ice cream cones come from Mrs A. B. Marshall's Book of Cookery (1888)"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "c4",
+        "text": "Italo Marchiony of New York was issued a patent for a cone mould on 15 December 1903.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Ice_cream_cone",
+            "title": "Ice cream cone - Wikipedia",
+            "quote": "issued 15 December 1903"
+          }
+        ],
+        "confidence": "high"
+      }
+    ],
+    "timeline": [],
+    "analogies": [],
+    "visualIdeas": [],
+    "openQuestions": []
+  },
+  "Script": {
+    "headline": "The Cone Wasn't Born at the Fair",
+    "cta": "Cone or cup? Pick one.",
+    "beats": [
+      {
+        "id": "b1",
+        "kind": "hook",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l1",
+            "text": "The ice cream cone wasn't invented at the 1904 World's Fair.",
+            "emphasis": [
+              "wasn't"
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.35
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "kind": "history",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "l2",
+            "text": "The story goes: an ice cream seller in St. Louis ran out of cups, and the waffle seller next to him rolled a waffle into a cone.",
+            "emphasis": [
+              "cone."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l3",
+            "text": "It's a great story. But even the claim is disputed. Several people say it was them.",
+            "emphasis": [
+              "disputed."
+            ],
+            "claimIds": [
+              "c1"
+            ],
+            "pauseAfterSec": 0.4
+          },
+          {
+            "id": "l4",
+            "text": "And cones are older. French cookbooks mentioned edible cones as early as 1825.",
+            "emphasis": [
+              "1825."
+            ],
+            "claimIds": [
+              "c2"
+            ],
+            "pauseAfterSec": 0.3
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "kind": "twist",
+        "musicCue": "drop",
+        "lines": [
+          {
+            "id": "l5",
+            "text": "In 1888, an English cookbook by Agnes Marshall printed a recipe for a cornet with cream.",
+            "emphasis": [
+              "cornet"
+            ],
+            "claimIds": [
+              "c3"
+            ],
+            "pauseAfterSec": 0.3
+          },
+          {
+            "id": "l6",
+            "text": "And a New Yorker, Italo Marchiony, patented a mould for cones in 1903. A year before the fair.",
+            "emphasis": [
+              "year"
+            ],
+            "claimIds": [
+              "c4"
+            ],
+            "pauseAfterSec": 0.4
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "kind": "cta",
+        "musicCue": "none",
+        "lines": [
+          {
+            "id": "lz",
+            "text": "Cone or cup? Pick one.",
+            "emphasis": [
+              "one."
+            ],
+            "claimIds": [],
+            "pauseAfterSec": 0.6
+          }
+        ]
+      }
+    ]
+  },
+  "Storyboard": {
+    "shots": [
+      {
+        "id": "sh1",
+        "lineId": "l1",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:38987559",
+            "prompt": "a vanilla ice cream cone on a dark background",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "focusY": 0.5
+        }
+      },
+      {
+        "id": "sh2",
+        "lineId": "l1",
+        "scene": {
+          "type": "typewriter",
+          "lead": "St. Louis World's Fair:",
+          "highlight": "1904",
+          "cps": 10
+        },
+        "anchor": "World's"
+      },
+      {
+        "id": "sh3",
+        "lineId": "l2",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:19664626",
+            "prompt": "a stack of golden waffles",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "The waffle seller next door"
+        }
+      },
+      {
+        "id": "sh4",
+        "lineId": "l3",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "users",
+            "label": "SEVERAL CLAIMANTS",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        }
+      },
+      {
+        "id": "sh5",
+        "lineId": "l4",
+        "scene": {
+          "type": "typewriter",
+          "lead": "French cookbooks:",
+          "highlight": "1825",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh6",
+        "lineId": "l5",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:7761650",
+            "prompt": "a hand holding an ice cream cone",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Cornet with cream, 1888"
+        }
+      },
+      {
+        "id": "sh7",
+        "lineId": "l6",
+        "scene": {
+          "type": "typewriter",
+          "lead": "cone mould patent:",
+          "highlight": "1903",
+          "cps": 10
+        }
+      },
+      {
+        "id": "sh7b",
+        "lineId": "l6",
+        "scene": {
+          "type": "stat",
+          "value": "1 yr",
+          "caption": "before the fair",
+          "sourceClaimId": "c4"
+        },
+        "anchor": "year"
+      },
+      {
+        "id": "sh9",
+        "lineId": "lz",
+        "scene": {
+          "type": "versus",
+          "left": {
+            "icon": "ice-cream-cone",
+            "title": "CONE",
+            "label": ""
+          },
+          "right": {
+            "icon": "cup-soda",
+            "title": "CUP",
+            "label": ""
+          },
+          "winner": "none"
+        }
+      },
+      {
+        "id": "sh10",
+        "lineId": "lz",
+        "scene": {
+          "type": "endcard",
+          "handle": "@hiddeninplainsight1_tv"
+        },
+        "anchor": "one."
+      }
+    ]
+  },
+  "PublishCopy": {
+    "title": "The Ice Cream Cone Wasn't Invented at the World's Fair",
+    "description": "The ice cream cone wasn't invented at the 1904 World's Fair.\nThe story says a St. Louis ice cream seller ran out of cups and the waffle seller next door rolled a waffle into a cone, but even that claim is disputed. French cookbooks mentioned edible cones by 1825, Agnes Marshall printed a cornet recipe in 1888, and Italo Marchiony patented a cone mould in 1903.\nSources: https://en.wikipedia.org/wiki/Ice_cream_cone",
+    "hashtags": [
+      "icecream",
+      "foodhistory",
+      "mythbusting"
+    ],
+    "keywords": [
+      "who invented the ice cream cone",
+      "ice cream cone 1904 world's fair",
+      "Italo Marchiony",
+      "Agnes Marshall cornet",
+      "ice cream cone myth"
+    ],
+    "hook": "The ice cream cone wasn't invented at the 1904 World's Fair.",
+    "altText": "Motion-graphics explainer on the real history of the ice cream cone.",
+    "pinnedComment": "Cone or cup? Pick one.",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ice_cream_cone",
+        "title": "Ice cream cone - Wikipedia"
+      }
+    ]
+  },
+  "Review": {
+    "pass": true,
+    "score": 90,
+    "issues": []
+  }
+}
