@@ -207,6 +207,23 @@
         }
       },
       {
+        "id": "sh3b",
+        "lineId": "l2",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:39706611",
+            "prompt": "pink ice pops on ice",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "Soda powder and water"
+        },
+        "anchor": "mixed"
+      },
+      {
         "id": "sh4",
         "lineId": "l3",
         "scene": {
@@ -248,6 +265,21 @@
         }
       },
       {
+        "id": "sh6b",
+        "lineId": "l4",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "party-popper",
+            "label": "A FIREMAN'S BALL",
+            "color": "#FFD400",
+            "glow": "yes"
+          }
+        },
+        "anchor": "fireman's"
+      },
+      {
         "id": "sh7",
         "lineId": "l5",
         "scene": {
@@ -268,7 +300,7 @@
         }
       },
       {
-        "id": "sh9",
+        "id": "sh11",
         "lineId": "lz",
         "scene": {
           "type": "versus",
@@ -286,7 +318,7 @@
         }
       },
       {
-        "id": "sh10",
+        "id": "sh12",
         "lineId": "lz",
         "scene": {
           "type": "endcard",

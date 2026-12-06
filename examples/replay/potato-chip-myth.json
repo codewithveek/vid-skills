@@ -208,6 +208,22 @@
         }
       },
       {
+        "id": "sh2b",
+        "lineId": "l2",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:13427809",
+            "prompt": "a bowl of crinkle-cut chips",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn"
+        },
+        "anchor": "restaurant"
+      },
+      {
         "id": "sh3",
         "lineId": "l2",
         "scene": {
@@ -239,6 +255,21 @@
         }
       },
       {
+        "id": "sh4b",
+        "lineId": "l3",
+        "scene": {
+          "type": "diagram",
+          "template": "icon-draw",
+          "data": {
+            "icon": "heart",
+            "label": "THE CUSTOMER LOVED THEM",
+            "color": "#FF3B30",
+            "glow": "yes"
+          }
+        },
+        "anchor": "customer"
+      },
+      {
         "id": "sh5",
         "lineId": "l4",
         "scene": {
@@ -247,6 +278,23 @@
           "highlight": "Cornelius Vanderbilt",
           "cps": 12
         }
+      },
+      {
+        "id": "sh5b",
+        "lineId": "l4",
+        "scene": {
+          "type": "broll",
+          "asset": {
+            "kind": "image",
+            "query": "pexels:15326809",
+            "prompt": "homemade crisps in a blue bowl",
+            "prefer": "stock"
+          },
+          "treatment": "natural",
+          "move": "pushIn",
+          "label": "An ad campaign, not history"
+        },
+        "anchor": "tycoon"
       },
       {
         "id": "sh6",
@@ -284,7 +332,7 @@
         }
       },
       {
-        "id": "sh9",
+        "id": "sh12",
         "lineId": "lz",
         "scene": {
           "type": "versus",
@@ -302,7 +350,7 @@
         }
       },
       {
-        "id": "sh10",
+        "id": "sh13",
         "lineId": "lz",
         "scene": {
           "type": "endcard",
