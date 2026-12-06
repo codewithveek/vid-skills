@@ -61,6 +61,6 @@ What the channel's own numbers say, and the rules every new Short follows. Updat
 | Chainsaw, tomato court case, Mayday | 2–5 | n/a |
 
 - Everyday food and objects with an "invented for something else" or "court case" angle keep landing at ~1–1.2K.
-- **Three Shorts got almost no views at all.** Each went up within hours of three others on the same day (four on 28 Nov, four on 1 Dec). The feed tests a channel's uploads one after another; a burst splits that test. **Post at most 2 a day, at least 6 hours apart.**
+- **Three Shorts got almost no views at all.** Each went up within hours of three others on the same day (four on 28 Nov, four on 1 Dec). The likely cause (not proven) is that a burst of uploads splits the small test audience the feed gives a channel. The fix is cheap either way: **post at most 2 a day, at least 6 hours apart.**
 - A reposted video (Christmas lights) got 2 views: never re-upload a Short; YouTube treats it as a duplicate.
 - The spoken question close has not produced comments yet (2 in 10 days). Keep it for the loop, and use the pinned comment to answer your own question and start the thread.
