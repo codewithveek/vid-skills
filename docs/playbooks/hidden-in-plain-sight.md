@@ -43,3 +43,24 @@ What the channel's own numbers say, and the rules every new Short follows. Updat
 2. Settle the debate, with a real ruling or document (tomato court case, Jaffa Cakes, Pringles, toilet-roll patent).
 3. Word origins of everyday things (turkey, robot, mayday).
 4. Myth-busts with a checkable twist (lightning).
+
+## Week of 27 Nov – 6 Dec: the new format
+
+| Short | Views | Avg % viewed |
+| --- | --- | --- |
+| The first ketchup had no tomatoes | 1,223 | 37% |
+| The first rubber eraser was an accident | 1,222 | 58% |
+| Pencils are yellow because of one brand | 1,202 | 39% |
+| Super Glue was rejected for being too sticky | 1,199 | 38% |
+| Kleenex was invented to remove makeup | 1,127 | 31% |
+| Pringles went to court to prove they aren't crisps | 1,016 | 49% |
+| Bell wanted us to say ahoy | 873 | 45% |
+| The treadmill was invented to punish prisoners | 463 | 37% |
+| Bubble wrap / Coca-Cola | 154–158 | 30–48% |
+| Slinky, Listerine (2 days old) | 27–39 | 42–46% |
+| Chainsaw, tomato court case, Mayday | 2–5 | n/a |
+
+- Everyday food and objects with an "invented for something else" or "court case" angle keep landing at ~1–1.2K.
+- **Three Shorts got almost no views at all.** Each went up within hours of three others on the same day (four on 28 Nov, four on 1 Dec). The feed tests a channel's uploads one after another; a burst splits that test. **Post at most 2 a day, at least 6 hours apart.**
+- A reposted video (Christmas lights) got 2 views: never re-upload a Short; YouTube treats it as a duplicate.
+- The spoken question close has not produced comments yet (2 in 10 days). Keep it for the loop, and use the pinned comment to answer your own question and start the thread.
