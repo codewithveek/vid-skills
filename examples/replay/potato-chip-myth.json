@@ -262,12 +262,12 @@
           "template": "icon-draw",
           "data": {
             "icon": "heart",
-            "label": "THE CUSTOMER LOVED THEM",
+            "label": "HE LOVED THEM",
             "color": "#FF3B30",
             "glow": "yes"
           }
         },
-        "anchor": "And"
+        "anchor": "point."
       },
       {
         "id": "sh5",
