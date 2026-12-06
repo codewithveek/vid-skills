@@ -31,7 +31,7 @@ video("potato-chip-myth.json", "The famous potato chip origin story is a myth", 
   sh("sh6b", "l5", tw("The Cook's Oracle:", "1817", 10), "London"),
   sh("sh7", "l6", stat("36 yrs", "before the 'invention'", "c4"))],
   "The Famous Potato Chip Origin Story Is a Myth",
-  "The famous story of how potato chips were invented isn't true.\nThe legend says that in 1853, cook George Crum sliced potatoes paper-thin to annoy a customer who sent back his fries, and a 1973 ad even claimed the customer was Cornelius Vanderbilt. But a recipe for fried potato shavings was printed in London in 1817, 36 years earlier.",
+  "The famous story of how potato chips were invented isn't true.\nThe legend says that in 1853, cook George Crum sliced potatoes paper-thin after a customer sent back his fries, and a 1973 ad even claimed the customer was Cornelius Vanderbilt. But a recipe for fried potato shavings was printed in London in 1817, 36 years earlier.",
   ["potatochips", "foodhistory", "mythbusting"], ["potato chip origin myth", "George Crum potato chips", "who invented potato chips", "Saratoga chips", "Cook's Oracle 1817"],
   "The famous story of how potato chips were invented isn't true.", "Motion-graphics explainer on the potato chip origin myth.", [(U, T)])
 
